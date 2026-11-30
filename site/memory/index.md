@@ -16,6 +16,8 @@ From that activity it also extracts small, specific facts about you: your intere
 
 What you do recently counts for more than something you did once. Relevance decays: a current habit outweighs a one-off detour from months ago, so the picture stays in step with your life instead of being anchored to your past.
 
+The AI that Phi provides is currently free to use, within certain usage limits. Memory also uses AI when it updates in the background, so new content can sometimes take a while to appear, and not everything is added to your Memory. This does not reduce what is already saved in your Memory.
+
 ## Nebula
 
 What Memory learns is not a black box. **Nebula** is the current visual Memory view, replacing the older Memory Galaxy experience. It turns what Phi has learned into a starfield-like map of memories and clusters, so you can explore the themes, places, topics, and activity patterns that shape your assistant's context. You can look through it to see what the assistant has picked up and how the pieces connect, rather than taking it on trust.

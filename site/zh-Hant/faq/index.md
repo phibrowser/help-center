@@ -318,7 +318,7 @@ Phi Link 官方機器人已停止服務。請透過 Telegram 的 **@BotFather** 
 ## 價格與供應情況
 
 ::: details Phi 是免費的嗎？
-是，目前免費。Phi Browser 現階段可免費使用，AI 的用量也包含在內。
+是，目前免費。Phi Browser 現階段可免費使用，AI 的用量也包含在內，但有一定的使用量上限。
 :::
 
 ::: details Phi 會永遠免費嗎？

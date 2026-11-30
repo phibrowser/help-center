@@ -55,7 +55,7 @@ De optie verdwijnt wanneer de oorspronkelijke Space of het oorspronkelijke Profi
 
 ### Gebruikslimieten {#usage-limits}
 
-De assistent heeft een gebruikstegoed. Bereik je dat, dan meldt een banner boven het berichtveld dat en, als er een vast tijdstip is, wanneer je verder kunt. Tot dan kun je nog typen, maar niet versturen. Geheugen, widgets en taken die via [Privé-AI](/nl/private-ai/) lopen, hebben hier geen last van. Phi toont niet hoeveel van het tegoed er nog over is.
+De assistent heeft een gebruikstegoed. Bereik je dat, dan meldt een banner boven het berichtveld dat en, als er een vast tijdstip is, wanneer je verder kunt. Tot dan kun je nog typen, maar niet versturen. Chat en webtaken die je hebt overgezet naar [een andere AI-bron](/nl/private-ai/), hebben hier geen last van. Phi toont niet hoeveel van het tegoed er nog over is.
 
 ## Chatten met tabbladen {#chat-with-tabs}
 

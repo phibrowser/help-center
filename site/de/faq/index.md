@@ -317,7 +317,7 @@ Ja. Du nutzt deinen Phi-Assistenten über deinen eigenen Telegram-Bot, dessen Na
 ## Preise & Verfügbarkeit
 
 ::: details Ist Phi kostenlos?
-Ja, im Moment. Phi Browser ist derzeit kostenlos nutzbar, und die KI-Nutzung ist enthalten.
+Ja, im Moment. Phi Browser ist derzeit kostenlos nutzbar, und die KI-Nutzung ist im Rahmen bestimmter Nutzungslimits enthalten.
 :::
 
 ::: details Bleibt Phi für immer kostenlos?

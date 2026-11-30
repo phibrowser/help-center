@@ -55,7 +55,7 @@ La opción desaparece si el Espacio o el Perfil original se ha eliminado, o si e
 
 ### Límites de uso {#usage-limits}
 
-El asistente tiene un límite de uso. Si lo alcanzas, un aviso encima del cuadro de mensaje te lo indica y, cuando hay una hora fijada, te dice cuándo puedes continuar. Hasta entonces puedes seguir escribiendo, pero no enviar. La Memoria, los widgets y las tareas que se ejecutan a través de la [IA privada](/es/private-ai/) no se ven afectados. Phi no muestra cuánto te queda del límite.
+El asistente tiene un límite de uso. Si lo alcanzas, un aviso encima del cuadro de mensaje te lo indica y, cuando hay una hora fijada, te dice cuándo puedes continuar. Hasta entonces puedes seguir escribiendo, pero no enviar. El chat y las tareas web que hayas cambiado a [otra fuente de IA](/es/private-ai/) no se ven afectados. Phi no muestra cuánto te queda del límite.
 
 ## Chat con pestañas {#chat-with-tabs}
 

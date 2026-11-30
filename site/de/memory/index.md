@@ -16,6 +16,8 @@ Aus dieser Aktivität werden außerdem kleine, konkrete Fakten über dich abgele
 
 Was du in letzter Zeit tust, zählt mehr als etwas, das du einmal getan hast. Relevanz verblasst: Eine aktuelle Gewohnheit wiegt schwerer als ein einmaliger Abstecher von vor Monaten, sodass das Bild mit deinem Leben Schritt hält, statt an deiner Vergangenheit zu hängen.
 
+Die KI, die Phi bereitstellt, ist derzeit kostenlos nutzbar, allerdings mit bestimmten Nutzungslimits. Auch Erinnerungen nutzen KI, wenn sie im Hintergrund aktualisiert werden. Deshalb kann es manchmal etwas dauern, bis neue Inhalte erscheinen, und nicht alles wird in deine Erinnerungen aufgenommen. Was bereits in deinen Erinnerungen gespeichert ist, wird dadurch nicht weniger.
+
 ## Nebula
 
 Was die Erinnerungen lernen, ist keine Blackbox. **Nebula** ist die aktuelle visuelle Ansicht der Erinnerungen und löst die ältere Memory Galaxy ab. Sie verwandelt das, was Phi gelernt hat, in eine sternenfeldartige Karte aus Erinnerungen und Clustern, in der du die Oberthemen, Orte, Themen und Aktivitätsmuster erkunden kannst, die den Kontext deines Assistenten prägen. Du kannst dich darin umsehen und nachvollziehen, was der Assistent aufgeschnappt hat und wie die Teile zusammenhängen, statt es ihm blind glauben zu müssen.

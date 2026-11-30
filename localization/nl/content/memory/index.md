@@ -16,6 +16,8 @@ Uit die activiteit haalt het ook kleine, concrete feiten over jou: je interesses
 
 Wat je onlangs doet, telt zwaarder dan iets wat je één keer deed. Relevantie vervaagt: een huidige gewoonte weegt zwaarder dan een eenmalig uitstapje van maanden geleden, zodat het beeld met je leven meebeweegt in plaats van aan je verleden vast te zitten.
 
+De AI die Phi biedt, is op dit moment gratis te gebruiken, binnen bepaalde gebruikslimieten. Geheugen gebruikt ook AI wanneer het op de achtergrond wordt bijgewerkt. Daardoor kan het soms even duren voordat nieuwe inhoud verschijnt, en niet alles wordt aan je Geheugen toegevoegd. Wat al in je Geheugen is opgeslagen, wordt hierdoor niet minder.
+
 ## Nebula
 
 Wat Geheugen leert, is geen zwarte doos. **Nebula** is de huidige visuele weergave van je Geheugen en vervangt de oudere Memory Galaxy. Het zet wat Phi heeft geleerd om in een kaart van herinneringen en clusters, als een sterrenhemel, zodat je de thema's, plaatsen, onderwerpen en activiteitspatronen kunt verkennen die de context van je assistent vormen. Je kunt erdoorheen kijken om te zien wat de assistent heeft opgepikt en hoe de stukjes samenhangen, in plaats van het op goed vertrouwen aan te nemen.
