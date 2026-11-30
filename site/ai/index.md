@@ -55,7 +55,7 @@ The option disappears when the original Space or Profile has been deleted, or th
 
 ### Usage limits
 
-The assistant has a usage allowance. If you reach it, a banner above the message box says so and, when there is a set time, tells you when you can carry on. Until then you can still type, but not send. Memory, widgets, and tasks that run through [Private AI](/private-ai/) are not affected. Phi does not show how much of the allowance is left.
+The assistant has a usage allowance. If you reach it, a banner above the message box says so and, when there is a set time, tells you when you can carry on. Until then you can still type, but not send. Chat and Web tasks that you have switched to [another AI source](/private-ai/) are not affected. Phi does not show how much of the allowance is left.
 
 ## Chat with Tabs
 
