@@ -55,7 +55,7 @@ Die Option verschwindet, wenn der ursprüngliche Space oder das ursprüngliche P
 
 ### Nutzungslimits {#usage-limits}
 
-Für den Assistenten gilt ein Nutzungskontingent. Erreichst du es, weist ein Banner über dem Nachrichtenfeld darauf hin und sagt dir, wenn es einen festen Zeitpunkt gibt, wann du weitermachen kannst. Bis dahin kannst du weiter tippen, aber nicht senden. Erinnerungen, Widgets und Aufgaben, die über [Private KI](/de/private-ai/) laufen, sind nicht betroffen. Phi zeigt nicht an, wie viel vom Kontingent noch übrig ist.
+Für den Assistenten gilt ein Nutzungskontingent. Erreichst du es, weist ein Banner über dem Nachrichtenfeld darauf hin und sagt dir, wenn es einen festen Zeitpunkt gibt, wann du weitermachen kannst. Bis dahin kannst du weiter tippen, aber nicht senden. Chats und Webaufgaben, die du auf [eine andere KI-Quelle](/de/private-ai/) umgestellt hast, sind nicht betroffen. Phi zeigt nicht an, wie viel vom Kontingent noch übrig ist.
 
 ## Chat mit Tabs {#chat-with-tabs}
 

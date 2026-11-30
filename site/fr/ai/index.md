@@ -55,7 +55,7 @@ L'option disparaît quand l'Espace ou le Profil d'origine a été supprimé, ou 
 
 ### Limites d'utilisation {#usage-limits}
 
-L'assistant dispose d'un quota d'utilisation. Si vous l'atteignez, un bandeau au-dessus du champ de message vous le signale et, quand une heure précise est prévue, vous indique quand vous pourrez continuer. D'ici là, vous pouvez toujours écrire, mais pas envoyer. La Mémoire, les widgets et les tâches qui passent par l'[IA privée](/fr/private-ai/) ne sont pas concernés. Phi n'indique pas la part du quota qui reste.
+L'assistant dispose d'un quota d'utilisation. Si vous l'atteignez, un bandeau au-dessus du champ de message vous le signale et, quand une heure précise est prévue, vous indique quand vous pourrez continuer. D'ici là, vous pouvez toujours écrire, mais pas envoyer. Le chat et les tâches web que vous avez fait passer à [une autre source d'IA](/fr/private-ai/) ne sont pas concernés. Phi n'indique pas la part du quota qui reste.
 
 ## Conversation avec les onglets {#chat-with-tabs}
 

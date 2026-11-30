@@ -317,7 +317,7 @@ Ja. Je gebruikt je Phi-assistent via je eigen Telegram-bot, waarvan je de naam e
 ## Prijs en beschikbaarheid
 
 ::: details Is Phi gratis?
-Ja, voorlopig wel. Phi Browser is op dit moment gratis te gebruiken, en AI-gebruik zit inbegrepen.
+Ja, voorlopig wel. Phi Browser is op dit moment gratis te gebruiken, en AI-gebruik zit inbegrepen, binnen bepaalde gebruikslimieten.
 :::
 
 ::: details Blijft Phi voor altijd gratis?

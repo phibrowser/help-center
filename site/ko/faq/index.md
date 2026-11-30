@@ -317,7 +317,7 @@ Phi Link는 Phi Browser를 Telegram과 연결해 줘요. 휴대폰에서 어시�
 ## 가격과 제공 현황
 
 ::: details Phi는 무료인가요?
-네, 지금은 무료예요. Phi Browser는 현재 무료로 사용할 수 있고, AI 사용량도 포함되어 있어요.
+네, 지금은 무료예요. Phi Browser는 현재 무료로 사용할 수 있고, AI 사용량도 포함되어 있지만, 일정한 사용량 한도가 있어요.
 :::
 
 ::: details Phi는 영원히 무료인가요?

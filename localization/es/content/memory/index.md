@@ -16,6 +16,8 @@ De esa actividad también extrae datos pequeños y concretos sobre ti: tus inter
 
 Lo que haces recientemente cuenta más que algo que hiciste una sola vez. La relevancia decae: un hábito actual pesa más que un desvío puntual de hace meses, así la imagen se mantiene al día con tu vida en lugar de quedar anclada a tu pasado.
 
+La IA que ofrece Phi es gratuita actualmente, con ciertos límites de uso. La Memoria también usa IA cuando se actualiza en segundo plano, así que a veces el contenido nuevo puede tardar en aparecer, y no todo se incorpora a tu Memoria. Esto no reduce lo que ya está guardado en tu Memoria.
+
 ## Nebula
 
 Lo que la Memoria aprende no es una caja negra. **Nebula** es la vista visual actual de la Memoria, que sustituye a la anterior experiencia Memory Galaxy. Convierte lo que Phi ha aprendido en un mapa de recuerdos y agrupaciones con aspecto de campo de estrellas, para que explores los temas, los lugares, los asuntos y los patrones de actividad que dan forma al contexto de tu asistente. Puedes recorrerlo para ver qué ha captado el asistente y cómo se conectan las piezas, en lugar de tomarlo por un acto de fe.
