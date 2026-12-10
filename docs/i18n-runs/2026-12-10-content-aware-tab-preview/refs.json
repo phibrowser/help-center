@@ -1,0 +1,56 @@
+{
+  "en": {
+    "settings.navigation.advancedTitle": "Advanced",
+    "settings.advanced.sitePreviews.title": "Content aware tab preview",
+    "settings.advanced.tabPreview.showToggle": "Show a preview card when hovering over a tab",
+    "settings.advanced.sitePreviews.dotToggle": "Show activity dots on pinned tabs"
+  },
+  "de": {
+    "settings.navigation.advancedTitle": "Erweitert",
+    "settings.advanced.sitePreviews.title": "Inhaltsbasierte Tab-Vorschau",
+    "settings.advanced.tabPreview.showToggle": "Vorschaukarte anzeigen, wenn du den Mauszeiger über einen Tab bewegst",
+    "settings.advanced.sitePreviews.dotToggle": "Aktivitätspunkte auf angehefteten Tabs anzeigen"
+  },
+  "es": {
+    "settings.navigation.advancedTitle": "Avanzado",
+    "settings.advanced.sitePreviews.title": "Vista previa de pestañas según el contenido",
+    "settings.advanced.tabPreview.showToggle": "Mostrar una tarjeta de vista previa al pasar el cursor sobre una pestaña",
+    "settings.advanced.sitePreviews.dotToggle": "Mostrar puntos de actividad en las pestañas fijadas"
+  },
+  "fr": {
+    "settings.navigation.advancedTitle": "Avancés",
+    "settings.advanced.sitePreviews.title": "Aperçu des onglets basé sur le contenu",
+    "settings.advanced.tabPreview.showToggle": "Afficher une carte d'aperçu au survol d'un onglet",
+    "settings.advanced.sitePreviews.dotToggle": "Afficher les points d'activité sur les onglets épinglés"
+  },
+  "ja": {
+    "settings.navigation.advancedTitle": "詳細",
+    "settings.advanced.sitePreviews.title": "コンテンツに応じたタブプレビュー",
+    "settings.advanced.tabPreview.showToggle": "タブにポインタを合わせたときにプレビューカードを表示",
+    "settings.advanced.sitePreviews.dotToggle": "固定タブにアクティビティのドットを表示"
+  },
+  "ko": {
+    "settings.navigation.advancedTitle": "고급",
+    "settings.advanced.sitePreviews.title": "내용 인식 탭 미리보기",
+    "settings.advanced.tabPreview.showToggle": "탭 위에 마우스를 올리면 미리보기 카드 표시",
+    "settings.advanced.sitePreviews.dotToggle": "고정된 탭에 활동 점 표시"
+  },
+  "nl": {
+    "settings.navigation.advancedTitle": "Geavanceerd",
+    "settings.advanced.sitePreviews.title": "Tabbladvoorbeeld op basis van inhoud",
+    "settings.advanced.tabPreview.showToggle": "Toon een voorbeeldkaart wanneer je de aanwijzer op een tabblad houdt",
+    "settings.advanced.sitePreviews.dotToggle": "Toon activiteitsstippen op vastgezette tabbladen"
+  },
+  "zh-Hans": {
+    "settings.navigation.advancedTitle": "高级",
+    "settings.advanced.sitePreviews.title": "内容感知标签页预览",
+    "settings.advanced.tabPreview.showToggle": "鼠标悬停在标签页上时显示预览卡片",
+    "settings.advanced.sitePreviews.dotToggle": "在固定标签页上显示动态圆点"
+  },
+  "zh-Hant": {
+    "settings.navigation.advancedTitle": "進階",
+    "settings.advanced.sitePreviews.title": "內容感知分頁預覽",
+    "settings.advanced.tabPreview.showToggle": "游標停留在分頁上時顯示預覽卡片",
+    "settings.advanced.sitePreviews.dotToggle": "在釘選分頁上顯示新動態小圓點"
+  }
+}

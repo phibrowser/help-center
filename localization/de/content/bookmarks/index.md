@@ -29,6 +29,23 @@ Angeheftete Tabs sitzen oben in der Seitenleiste in einem Raster, für die Handv
 - **Ordne** angeheftete Tabs neu, indem du sie im Raster verschiebst.
 - **Hefte einen Split an.** Mit **Split anheften** bleiben alle Bereiche als ein angeheftetes Element zusammen. Mit **Split lösen** verschiebst du die Split View zurück in die Tab-Liste.
 
+## Inhaltsbasierte Tab-Vorschau {#content-aware-tab-preview}
+
+Bewege den Mauszeiger über einen angehefteten Tab oder ein Lesezeichen einer unterstützten Website, um die letzten Aktivitäten zu sehen. Das geht auch bei geschlossenem Tab. Phi verwendet dafür die gespeicherte URL und das Konto, mit dem du im aktuellen Profil angemeldet bist. Klicke auf einen Eintrag in der Vorschaukarte, um ihn direkt im angehefteten Tab oder im Lesezeichen zu öffnen.
+
+| Website         | Was die Karte zeigt                                                                                 |
+| --------------- | --------------------------------------------------------------------------------------------------- |
+| Gmail           | Ungelesene Nachrichten im Posteingang des Kontos aus der gespeicherten URL.                         |
+| Google Calendar | Laufende und anstehende Termine auf einer Zeitleiste, die sechs Stunden des heutigen Tages abdeckt. |
+| Linear          | Offene Issues, die dir zugewiesen sind oder die du erstellt hast.                                   |
+| Notion          | Zuletzt besuchte Seiten, nach Workspace gruppiert.                                                  |
+
+Wenn die Schaltfläche **+** angezeigt wird, kannst du darüber in Gmail eine E-Mail verfassen, in Google Calendar einen Termin erstellen oder in Notion eine neue Seite anlegen.
+
+Angeheftete Gmail-Tabs zeigen einen roten Punkt, wenn eine in der letzten Stunde eingegangene Nachricht noch ungelesen ist. Bei angehefteten Google-Calendar-Tabs weist der Punkt auf Termine hin, die in der nächsten Stunde beginnen. Bei einem nicht ausgewählten Lesezeichen für Gmail, Google Calendar oder Linear können Aktivitäten in der Seitenleiste unter dem Titel stehen.
+
+Unter **Einstellungen → Erweitert → Inhaltsbasierte Tab-Vorschau** wählst du aus, welche Websites Phi prüft. Standardmäßig sind alle vier aktiviert. Schaltest du eine Website aus, fragt Phi dort keine Vorschaudaten mehr ab. Um die roten Punkte auszublenden, schalte **Aktivitätspunkte auf angehefteten Tabs anzeigen** aus. Für die Vorschaukarten gibt es unter **Einstellungen → Erweitert** den eigenen Schalter **Vorschaukarte anzeigen, wenn du den Mauszeiger über einen Tab bewegst**. Schaltest du ihn aus, bleiben die Aktivitäten in der Seitenleiste sichtbar.
+
 ## Einen Geltungsbereich für angeheftete Tabs wählen {#choose-a-pinned-tab-scope}
 
 Öffne **Einstellungen → Spaces** und lege mit **Geltungsbereich angehefteter Tabs** fest, wie weit deine angehefteten Tabs geteilt werden. Standard ist **Profil**.

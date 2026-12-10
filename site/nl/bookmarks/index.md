@@ -29,6 +29,23 @@ Vastgezette tabbladen staan boven in de zijbalk in een raster, voor het handjevo
 - **Herschik** vastgezette tabbladen door ze binnen het raster te verslepen.
 - **Zet een split vast.** Met **Zet split vast** blijven alle deelvensters als één vastgezet item bij elkaar. Kies **Maak split los** om de Split View terug te zetten in de tabbladlijst.
 
+## Tabbladvoorbeeld op basis van inhoud {#content-aware-tab-preview}
+
+Houd de aanwijzer op een vastgezet tabblad of een bladwijzer van een ondersteunde site om recente activiteit te bekijken, ook als het tabblad gesloten is. Phi gebruikt de bewaarde URL en het account waarmee je in het huidige Profiel bent ingelogd. Klik op een item in de kaart om het in dat vastgezette tabblad of die bladwijzer te openen.
+
+| Site            | Wat je op de kaart ziet                                                        |
+| --------------- | ------------------------------------------------------------------------------ |
+| Gmail           | Ongelezen berichten in de inbox van het account dat in de bewaarde URL staat.  |
+| Google Calendar | Lopende en komende afspraken op een tijdlijn van zes uur voor vandaag.         |
+| Linear          | Openstaande issues die aan jou zijn toegewezen of die je zelf hebt aangemaakt. |
+| Notion          | Onlangs bezochte pagina's, gegroepeerd per werkruimte.                         |
+
+Als de knop **+** beschikbaar is, kun je daarmee een e-mail opstellen in Gmail, een afspraak maken in Google Calendar of een nieuwe pagina beginnen in Notion.
+
+Een vastgezet Gmail-tabblad toont een rode stip voor ongelezen berichten die je in het afgelopen uur hebt ontvangen. Op een vastgezet Google Calendar-tabblad verschijnt een stip voor afspraken die binnen het komende uur beginnen. In de zijbalk kan onder de titel van een Gmail-, Google Calendar- of Linear-bladwijzer activiteit verschijnen als die bladwijzer niet is geselecteerd.
+
+Open **Instellingen → Geavanceerd → Tabbladvoorbeeld op basis van inhoud** om te kiezen welke sites Phi controleert. Alle vier staan standaard aan. Als je een site uitzet, controleert Phi die site niet meer op activiteit voor de voorbeelden. Zet **Toon activiteitsstippen op vastgezette tabbladen** uit om de rode stippen te verbergen. Voor de kaarten vind je onder **Instellingen → Geavanceerd** een aparte schakelaar, **Toon een voorbeeldkaart wanneer je de aanwijzer op een tabblad houdt**. Als je die uitzet, blijft de activiteit in de zijbalk zichtbaar.
+
 ## Kies een bereik voor vastgezette tabbladen {#choose-a-pinned-tab-scope}
 
 Open **Instellingen → Spaces** en kies met **Bereik van vastgezette tabbladen** hoe breed je vastgezette tabbladen worden gedeeld. **Profiel** is de standaard.

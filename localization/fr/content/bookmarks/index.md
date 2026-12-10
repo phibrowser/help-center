@@ -29,6 +29,23 @@ Les onglets épinglés occupent le haut de la barre latérale, en grille, pour l
 - **Réorganisez** les onglets épinglés en les faisant glisser dans la grille.
 - **Épinglez une Split View.** Choisissez **Épingler le Split View** pour garder tous les volets dans un seul élément épinglé. **Désépingler la Split View** la remet dans la liste des onglets.
 
+## Aperçu des onglets basé sur le contenu {#content-aware-tab-preview}
+
+Survolez l'onglet épinglé ou le favori d'un site pris en charge pour voir son activité récente, même si l'onglet est fermé. Phi utilise l'URL enregistrée et le compte auquel vous êtes connecté dans le Profil actuel. Cliquez sur un élément de la carte pour l'ouvrir dans cet onglet épinglé ou ce favori.
+
+| Site            | Contenu de la carte                                                                       |
+| --------------- | ----------------------------------------------------------------------------------------- |
+| Gmail           | Les messages non lus dans la boîte de réception du compte indiqué dans l'URL enregistrée. |
+| Google Calendar | Les événements en cours et à venir sur une plage de six heures de la journée en cours.    |
+| Linear          | Les tickets ouverts qui vous sont attribués ou que vous avez créés.                       |
+| Notion          | Les pages consultées récemment, regroupées par espace de travail.                         |
+
+Lorsque le bouton **+** est disponible, il permet de rédiger un message dans Gmail, de créer un événement dans Google Calendar ou de commencer une nouvelle page dans Notion.
+
+Un point rouge apparaît sur un onglet Gmail épinglé si vous avez reçu au cours de la dernière heure un message encore non lu. Sur un onglet Google Calendar épinglé, il signale un événement qui commence dans l'heure qui vient. Dans la barre latérale, l'activité peut aussi s'afficher sous le titre d'un favori Gmail, Google Calendar ou Linear lorsque ce favori n'est pas sélectionné.
+
+Ouvrez **Paramètres → Avancés → Aperçu des onglets basé sur le contenu** pour choisir les sites dont Phi vérifie l'activité. Les quatre sites sont activés par défaut. Désactivez un site pour que Phi cesse d'y rechercher du contenu pour les aperçus. Pour masquer les points rouges, désactivez **Afficher les points d'activité sur les onglets épinglés**. Dans **Paramètres → Avancés**, le réglage **Afficher une carte d'aperçu au survol d'un onglet** commande séparément les cartes. Si vous le désactivez, l'activité reste visible dans la barre latérale.
+
 ## Choisir la portée des onglets épinglés {#choose-a-pinned-tab-scope}
 
 Ouvrez **Paramètres → Espaces**, puis utilisez **Portée des onglets épinglés** pour choisir jusqu'où vos onglets épinglés sont partagés. **Profil** est la valeur par défaut.

@@ -29,6 +29,23 @@ Las pestañas fijadas se sitúan en la parte superior de la barra lateral, en un
 - **Reordena** las pestañas fijadas arrastrándolas por la cuadrícula.
 - **Fija una Vista dividida.** Con **Fijar vista dividida**, los paneles quedan juntos como un solo elemento fijado. Elige **No fijar la vista dividida** para devolverla a la lista de pestañas.
 
+## Vista previa de pestañas según el contenido {#content-aware-tab-preview}
+
+Pasa el cursor sobre una pestaña fijada o un marcador de un sitio compatible para ver la actividad reciente, incluso si la pestaña está cerrada. Phi usa la URL guardada y la cuenta con la que iniciaste sesión en el Perfil actual. Haz clic en un elemento de la tarjeta para abrirlo en esa misma pestaña fijada o en ese marcador.
+
+| Sitio           | Qué muestra la tarjeta                                                                   |
+| --------------- | ---------------------------------------------------------------------------------------- |
+| Gmail           | Los mensajes sin leer de la bandeja de entrada de la cuenta indicada en la URL guardada. |
+| Google Calendar | Los eventos en curso y los próximos en una franja de seis horas del día de hoy.          |
+| Linear          | Las incidencias abiertas que tienes asignadas o que creaste.                             |
+| Notion          | Las páginas visitadas recientemente, agrupadas por espacio de trabajo.                   |
+
+Cuando está disponible, el botón **+** te permite redactar un correo en Gmail, crear un evento en Google Calendar o crear una página en Notion.
+
+Las pestañas fijadas de Gmail muestran un punto rojo si hay correo recibido en la última hora que sigue sin leer. En las pestañas fijadas de Google Calendar, el punto indica que hay eventos que empiezan en la próxima hora. En la barra lateral, los marcadores de Gmail, Google Calendar o Linear pueden mostrar actividad debajo de su título cuando no están seleccionados.
+
+En **Configuración → Avanzado → Vista previa de pestañas según el contenido**, elige qué sitios consulta Phi. Los cuatro están activados de forma predeterminada. Desactiva un sitio para que Phi deje de consultarlo para las vistas previas. Para ocultar los puntos rojos, desactiva **Mostrar puntos de actividad en las pestañas fijadas**. Las tarjetas tienen su propio ajuste en **Configuración → Avanzado**, llamado **Mostrar una tarjeta de vista previa al pasar el cursor sobre una pestaña**. Si lo desactivas, la actividad sigue visible en la barra lateral.
+
 ## Elige el alcance de las pestañas fijadas {#choose-a-pinned-tab-scope}
 
 Abre **Configuración → Espacios** y usa **Alcance de pestañas fijadas** para decidir hasta dónde se comparten tus pestañas fijadas. **Perfil** es el valor predeterminado.
