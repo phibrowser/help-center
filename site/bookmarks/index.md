@@ -29,6 +29,23 @@ Pinned tabs sit at the top of the sidebar in a grid, for the handful of pages yo
 - **Reorder** pinned tabs by dragging them around the grid.
 - **Pin a Split.** **Pin Split** keeps the panes together as one pinned item. Choose **Unpin Split** to return it to the tab list.
 
+## Content aware tab preview {#content-aware-tab-preview}
+
+Hover over a pinned tab or bookmark for a supported site to see recent activity, even when the tab is closed. Phi uses the saved URL and the account you're signed in to in the current Profile. Click an item in the card to open it in that pinned tab or bookmark.
+
+| Site            | What the card shows                                           |
+| --------------- | ------------------------------------------------------------- |
+| Gmail           | Unread inbox messages for the account in the saved URL.       |
+| Google Calendar | Ongoing and upcoming events on a six-hour timeline for today. |
+| Linear          | Open issues assigned to you or created by you.                |
+| Notion          | Recently visited pages, grouped by workspace.                 |
+
+When available, the **+** button lets you compose an email in Gmail, create an event in Google Calendar, or start a page in Notion.
+
+Pinned Gmail tabs show a red dot for unread mail received in the past hour. Pinned Google Calendar tabs show one for events starting in the next hour. In the sidebar, an unselected Gmail, Google Calendar, or Linear bookmark can show activity under its title.
+
+Open **Settings → Advanced → Content aware tab preview** to choose which sites Phi checks. All four are on by default. Turn off a site to stop Phi checking it for previews. To hide the red dots, turn off **Show activity dots on pinned tabs**. The hover cards have a separate switch in **Settings → Advanced** called **Show a preview card when hovering over a tab**. Turning it off leaves sidebar activity visible.
+
 ## Choose a pinned tab scope
 
 Open **Settings → Spaces**, then use **Pinned tab scope** to choose how widely your pinned tabs are shared. **Profile** is the default.
