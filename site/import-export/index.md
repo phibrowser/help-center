@@ -71,7 +71,7 @@ Phi can export the **current Space's** bookmarks to an HTML file. Open the **Boo
 - The file is the same standard **Netscape bookmark** format described above, so it imports cleanly into Chrome, Safari, Firefox, Edge, or back into Phi through **From a file**.
 - Export covers the Space you are currently in. Because bookmarks are [per-Space](/bookmarks/), switch Spaces and export again to save another Space's set.
 - **Export Bookmarks…** is greyed out when the current Space has no bookmarks, and it is unavailable in Incognito Spaces (which never hold a bookmark tree).
-- A [Split](/layouts/) bookmark, which pairs two pages in one entry, is written out as two ordinary entries so the standard format can represent it.
+- A [Split View](/layouts/#split-view) bookmark exports its first two pages as separate entries. If the bookmark has a third or fourth pane, save those pages as individual bookmarks before exporting to include them in the HTML file.
 
 ### The round trip
 

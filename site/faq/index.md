@@ -119,7 +119,7 @@ Bookmarks are always per Space, and each Space keeps its own set. Pinned tabs ca
 :::
 
 ::: details How do I pin or unpin a tab?
-Right-click a tab and choose **Pin**, or drag it into the pinned grid at the top of the sidebar. **Unpin** returns it to the tab list. You can reorder pinned tabs by dragging, and use **Pin Split** to keep a two-pane setup as one pinned item.
+Right-click a tab and choose **Pin**, or drag it into the pinned grid at the top of the sidebar. **Unpin** returns it to the tab list. You can reorder pinned tabs by dragging, and use **Pin Split** to keep a Split View as one pinned item.
 :::
 
 ::: details How do I return a pinned tab or bookmark to its original page?
@@ -137,15 +137,15 @@ Yes. Phi uses the same broad living-sidebar idea, where saved pages stay visible
 ## Split View & Tab Groups
 
 ::: details How should I think about Tabs, Split View, and Tab Groups?
-Tabs are your current pages. Split View places two pages side by side. Tab Groups collect related pages together by project or topic.
+Tabs are your current pages. Split View shows up to four pages in one window. Tab Groups collect related pages together by project or topic.
 :::
 
 ::: details What is Split View?
-Split View lets you place two pages next to each other inside the same Phi window, which is useful for reading and writing at once, comparing two pages, or keeping documentation next to a web app.
+Split View shows two to four pages side by side or stacked. You can keep a draft, its source material, and a reference page visible while you write.
 :::
 
 ::: details How do I create a Split View?
-Right-click a tab, bookmark, or pinned tab and choose **Open as Split**, or drag a tab onto the current page. You can also hold **Option (⌥)** and click a pinned tab, bookmark, or link on a webpage. Phi opens it beside the current tab in Split View.
+Select two to four tabs, right-click the selection, and choose **Open as Split**. To start with a link, Option-click (⌥-click) an eligible link to open it beside your current page. See [Split View](/layouts/#split-view) for how to add or resize panes.
 :::
 
 ::: details What are Tab Groups?
@@ -157,7 +157,7 @@ They are designed to work together: you can use Split View inside a group and mo
 :::
 
 ::: details Can the assistant understand a Split View or a whole Tab Group?
-Yes. When you chat from a Split View, Phi can use context from both pages; from a Tab Group, it can use context from the whole group, so you can ask across related pages without explaining your setup.
+Yes. When you chat from a Split View, you can ask about the pages in it. You can also attach a whole Tab Group to ask about related pages together.
 :::
 
 ::: details Are Tab Groups the same as bookmarks?

@@ -1,5 +1,5 @@
 ---
-description: "Learn when to use a Kiosk window, switch Profiles, move a page into a Space, and choose which links open in Kiosk."
+description: "Learn when to use a Kiosk window, switch Profiles, move a page into a Space, choose which links open in Kiosk, and restore an automatically archived page."
 ---
 
 # Kiosk
@@ -67,6 +67,14 @@ Open **Settings → Navigation**, then find **Kiosk**.
 - **Open Kiosk when clicking links with ⌘⌥ held** lets you hold Command and Option while clicking a link in Phi. Turn it off if you do not want that gesture to open a Kiosk.
 
 These switches do not remove the **Open in Kiosk** item from a link's right-click menu.
+
+## Automatically archive inactive Kiosk windows
+
+Open **Settings → Navigation → Kiosk** and set **Archive inactive Kiosk windows after** to **1 hour**, **6 hours**, or **12 hours**. The default is **Off**. This setting applies across Profiles, independently of [tab archiving](/tab-management/#automatically-archive-inactive-tabs).
+
+The idle time starts when you switch away from the Kiosk window. A Kiosk playing audio, using the microphone or camera, or sharing the screen stays open while that activity continues. Once the window has been idle long enough, Phi closes it and saves the page in that Profile's History.
+
+To bring the page back, open History in the same Profile, select **Archived**, and choose **Kiosk** from the filter menu. Right-click the entry and choose **Restore**. The page reopens as a regular tab in a Space.
 
 ## What's next
 

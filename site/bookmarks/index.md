@@ -16,7 +16,7 @@ This is the idea Arc and Dia popularized: the sidebar holds living things, not a
 
 - **Create a bookmark** by dragging a tab into the sidebar, or right-click a tab and choose **Add to Bookmark** (it reads **Add to Bookmark Bar** in Comfortable Mode). Use **Add to Folder** to drop it straight into a folder.
 - **Organize with folders.** Bookmarks nest into folders, and you can make a sub-folder with **New Nested Folder…**.
-- **Save a Split as one bookmark.** From a Split View, **Add Split to Bookmark** keeps both pages as a single entry that reopens the pair together.
+- **Save a Split as one bookmark.** Choose **Add Split to Bookmark** to save every page in the Split View as one entry. Open the bookmark to bring the panes back together.
 - **Manage a bookmark** from its right-click menu: **Copy Link**, **Rename…**, **Edit…**, **Open in New Tab**, **Open as Split**, and **Delete**.
 
 Bookmarks are scoped to the Space you are in. Each [Space](/spaces/) keeps its own set, so a work Space's saved pages do not clutter a personal one.
@@ -27,7 +27,7 @@ Pinned tabs sit at the top of the sidebar in a grid, for the handful of pages yo
 
 - **Pin a tab** by right-clicking it and choosing **Pin**, or by dragging it into the pinned grid. **Unpin** from the same menu returns it to the tab list.
 - **Reorder** pinned tabs by dragging them around the grid.
-- **Pin a Split.** **Pin Split** keeps a two-pane setup as a single pinned item that reopens both sides; **Unpin Split** undoes it.
+- **Pin a Split.** **Pin Split** keeps the panes together as one pinned item. Choose **Unpin Split** to return it to the tab list.
 
 ## Choose a pinned tab scope
 
