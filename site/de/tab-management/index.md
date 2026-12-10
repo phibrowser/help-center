@@ -1,5 +1,5 @@
 ---
-description: "Wähle in Phi Browser mehrere Tabs und Lesezeichen aus und schließe, organisiere, verschiebe oder dupliziere sie gemeinsam über Spaces hinweg."
+description: "Organisiere Tabs und Lesezeichen über Spaces hinweg, lege fest, wann Phi inaktive Tabs archiviert, und stelle Seiten aus dem Verlauf wieder her."
 ---
 
 # Tabs & Lesezeichen verwalten
@@ -13,7 +13,7 @@ Baue eine Auswahl mit einer der beiden Tasten auf:
 - **Klicke bei gedrückter Befehlstaste (⌘)** auf einen Tab oder ein Lesezeichen, um das Element zur Auswahl hinzuzufügen oder daraus zu entfernen. Der aktive Tab ist automatisch enthalten; ein Befehlstaste-Klick auf einen weiteren Tab wählt also beide aus.
 - **Klicke bei gedrückter Umschalttaste** auf ein weiteres Element, um den zusammenhängenden Bereich zwischen ihm und deinem Ausgangspunkt auszuwählen.
 
-In der Seitenleiste kann ein Bereich sichtbare Tabs, Lesezeichen, Lesezeichenordner sowie die Inhalte ausgeklappter Gruppen und Ordner umfassen. Elemente, die in einer eingeklappten Gruppe oder einem eingeklappten Ordner verborgen sind, gehören nicht dazu. Eine Split View gilt als ein sichtbares Element, ihre beiden Bereiche bleiben also zusammen.
+In der Seitenleiste kann ein Bereich sichtbare Tabs, Lesezeichen, Lesezeichenordner sowie die Inhalte ausgeklappter Gruppen und Ordner umfassen. Elemente, die in einer eingeklappten Gruppe oder einem eingeklappten Ordner verborgen sind, gehören nicht dazu. Eine Split View gilt als ein sichtbares Element. Alle ihre Bereiche bleiben zusammen.
 
 Im Layout „Komfortabel“ funktionieren dieselben Klick-Gesten mit Befehls- und Umschalttaste für Tabs in der horizontalen Tab-Leiste. Die Mehrfachauswahl von Lesezeichen steht in den Layouts „Ausgewogen“ und „Performance“ über die Seitenleiste zur Verfügung.
 
@@ -25,7 +25,7 @@ Klicke ein beliebiges markiertes Element mit der rechten Maustaste an, um das St
 | ---------------------------------------------------- | ------------------------------------------------------------------------------------------- |
 | **Tabs duplizieren**                                 | Öffnet Kopien der ausgewählten Seiten im aktuellen Space.                                   |
 | **Links kopieren**                                   | Kopiert die URLs der ausgewählten Seiten als Liste.                                         |
-| **Als Split öffnen**                                 | Stellt genau zwei kompatible ausgewählte Elemente nebeneinander.                            |
+| **Als Split öffnen**                                 | Stellt zwei bis vier kompatible ausgewählte Elemente nebeneinander.                         |
 | **Zu Lesezeichen hinzufügen / Zu Ordner hinzufügen** | Sichert ausgewählte Tabs oder ordnet ausgewählte Lesezeichen am gewählten Ort ein.          |
 | **Tabs zu neuer Gruppe hinzufügen**                  | Erstellt aus kompatiblen ausgewählten Elementen eine Tab-Gruppe.                            |
 | **Tabs in Gruppe verschieben**                       | Verschiebt kompatible ausgewählte Elemente in eine bestehende Tab-Gruppe.                   |
@@ -59,5 +59,17 @@ Der aktuelle Space und Inkognito-Spaces werden nicht als Ziele angeboten. Währe
 ## Mehrfachauswahl verlassen
 
 Drücke die **Esc-Taste** oder klicke ein Element normal an, um dorthin zu wechseln und die Mehrfachauswahl zu verlassen. In der Seitenleiste hebt auch ein Klick auf eine leere Stelle die Auswahl auf. Die meisten Stapelaktionen heben sie nach Abschluss automatisch auf.
+
+## Inaktive Tabs automatisch archivieren {#automatically-archive-inactive-tabs}
+
+Öffne **Einstellungen → Profile** und wähle ein Profil aus. Unter **Tabs archivieren nach** stehen **12 Stunden**, **1 Tag**, **3 Tagen**, **7 Tagen** und **30 Tagen** zur Auswahl. Die Voreinstellung ist **Aus**. Die Einstellung gilt für normale Tabs in allen Spaces dieses Profils. Für Kiosk-Fenster gibt es [eine eigene Einstellung](/de/kiosk/#automatically-archive-inactive-kiosk-windows).
+
+Die Frist beginnt, wenn du die Archivierung einschaltest oder den Tab das letzte Mal verwendest, je nachdem, was später passiert. Phi prüft regelmäßig, welche Tabs inaktiv sind. Der aktive Tab, angeheftete Tabs und Tabs, die du direkt im Lesezeicheneintrag geöffnet hast, bleiben geöffnet. Das gilt auch, solange ein Tab Audio wiedergibt, das Mikrofon oder die Kamera verwendet oder den Bildschirm teilt. Inkognito-Spaces und Agenten-Spaces sind von der Archivierung ausgenommen.
+
+Sobald alle Seiten einer Split View die Voraussetzungen erfüllen, archiviert Phi sie als einen Eintrag. Manche temporären Seiten, darunter die Seite „Neuer Tab“, werden ohne Archiveintrag geschlossen.
+
+### Einen archivierten Tab wiederherstellen {#restore-an-archived-tab}
+
+Öffne im selben Profil den Verlauf (`phi://history`) und wähle **Archiviert**. Klicke mit der rechten Maustaste auf einen Eintrag und wähle **Wiederherstellen**. Phi öffnet die Seite wieder in ihrem ursprünglichen Space. Wurde dieser Space gelöscht, wähle einen anderen Space im selben Profil. Bei einer Split View werden auch die Reihenfolge und die Größe der Bereiche wiederhergestellt.
 
 Mehr dazu, wo Elemente zu Hause sind, steht in [Spaces & Profile](/de/spaces/). Wie Lesezeichen an Ort und Stelle öffnen und wie sich angeheftete Tabs verhalten, erklärt [Lesezeichen & angeheftete Tabs](/de/bookmarks/).

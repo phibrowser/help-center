@@ -1,5 +1,5 @@
 ---
-description: "Aprende cuándo usar una ventana de Kiosk, cambiar de Perfil, mover una página a un Espacio y elegir qué enlaces se abren en Kiosk."
+description: "Aprende cuándo usar una ventana de Kiosk, cómo cambiar de Perfil, mover una página a un Espacio, elegir qué enlaces se abren en Kiosk y restaurar una página archivada automáticamente."
 ---
 
 # Kiosk
@@ -67,6 +67,14 @@ Abre **Configuración → Navegación** y busca la sección **Kiosk**.
 - **Abrir Kiosk al hacer clic en enlaces con ⌘⌥ presionadas** te permite mantener presionadas Comando y Opción mientras haces clic en un enlace en Phi. Desactívalo si no quieres que ese gesto abra un Kiosk.
 
 Estos interruptores no quitan el elemento **Abrir en Kiosk** del menú del clic derecho de un enlace.
+
+## Archivar automáticamente las ventanas de Kiosk inactivas {#automatically-archive-inactive-kiosk-windows}
+
+Abre **Configuración → Navegación → Kiosk** y, en **Archivar ventanas de Kiosk inactivas después de**, elige **1 hora**, **6 horas** o **12 horas**. El valor predeterminado es **Desactivado**. Este ajuste se aplica a todos los Perfiles y es independiente del [archivado de pestañas](/es/tab-management/#automatically-archive-inactive-tabs).
+
+El tiempo de inactividad empieza a contar cuando cambias a otra ventana. Si la ventana de Kiosk reproduce audio, usa el micrófono o la cámara, o comparte la pantalla, permanece abierta mientras dure esa actividad. Cuando transcurre el tiempo de inactividad elegido, Phi cierra la ventana y guarda la página en el Historial de ese Perfil.
+
+Para recuperar la página, abre el Historial en el mismo Perfil, selecciona **Archivadas** y elige **Kiosk** en el menú de filtros. Haz clic derecho en la entrada y elige **Restaurar**. La página vuelve a abrirse como una pestaña normal en un Espacio.
 
 ## Próximos pasos
 

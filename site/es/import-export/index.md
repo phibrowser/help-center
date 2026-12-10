@@ -71,7 +71,7 @@ Phi puede exportar los marcadores del **Espacio actual** a un archivo HTML. Abre
 - El archivo usa el mismo formato estándar de **marcadores Netscape** descrito arriba, así que se importa sin problemas en Chrome, Safari, Firefox, Edge, o de vuelta en Phi mediante **Desde un archivo**.
 - La exportación cubre el Espacio en el que estás. Como los marcadores son [por Espacio](/es/bookmarks/), cambia de Espacio y exporta de nuevo para guardar el conjunto de otro Espacio.
 - **Exportar marcadores…** aparece atenuado cuando el Espacio actual no tiene marcadores, y no está disponible en los Espacios de incógnito (que nunca tienen árbol de marcadores).
-- Un marcador de [Vista dividida](/es/layouts/), que reúne dos páginas en una sola entrada, se escribe como dos entradas normales para que el formato estándar pueda representarlo.
+- Al exportar un marcador de [Vista dividida](/es/layouts/#vista-dividida), las dos primeras páginas se guardan como entradas separadas. Si hay un tercer o cuarto panel, guarda cada una de esas páginas como marcador individual antes de exportar para incluirlas también en el archivo HTML.
 
 ### El viaje de ida y vuelta
 

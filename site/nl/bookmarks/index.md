@@ -16,7 +16,7 @@ Dit is het idee dat Arc en Dia populair maakten: de zijbalk bevat levende dingen
 
 - **Maak een bladwijzer** door een tabblad naar de zijbalk te slepen, of klik met de rechtermuisknop op een tabblad en kies **Voeg toe aan bladwijzers** (in de lay-out Comfortabel staat er **Voeg toe aan bladwijzerbalk**). Gebruik **Voeg toe aan map** om hem direct in een map te plaatsen.
 - **Orden met mappen.** Bladwijzers nestelen in mappen, en met **Nieuwe submap…** maak je een map binnen een map.
-- **Bewaar een split als één bladwijzer.** Vanuit een Split View bewaart **Voeg split toe aan bladwijzers** beide pagina's als één item dat het paar samen weer opent.
+- **Bewaar een split als één bladwijzer.** Kies **Voeg split toe aan bladwijzers** om alle pagina's van de Split View in één bladwijzer te bewaren. Open de bladwijzer om alle deelvensters samen weer te openen.
 - **Beheer een bladwijzer** via zijn rechtsklikmenu: **Kopieer link**, **Wijzig naam…**, **Wijzig…**, **Open in nieuw tabblad**, **Open als split** en **Verwijder**.
 
 Bladwijzers horen bij de Space waarin je zit. Elke [Space](/nl/spaces/) houdt zijn eigen set bij, zodat de bewaarde pagina's van een werk-Space een persoonlijke Space niet vervuilen.
@@ -27,7 +27,7 @@ Vastgezette tabbladen staan boven in de zijbalk in een raster, voor het handjevo
 
 - **Zet een tabblad vast** door er met de rechtermuisknop op te klikken en **Zet vast** te kiezen, of door het naar het raster met vastgezette tabbladen te slepen. **Maak los** in hetzelfde menu zet het terug in de tabbladlijst.
 - **Herschik** vastgezette tabbladen door ze binnen het raster te verslepen.
-- **Zet een split vast.** **Zet split vast** bewaart een opstelling met twee panelen als één vastgezet item dat beide kanten weer opent; **Maak split los** draait dat terug.
+- **Zet een split vast.** Met **Zet split vast** blijven alle deelvensters als één vastgezet item bij elkaar. Kies **Maak split los** om de Split View terug te zetten in de tabbladlijst.
 
 ## Kies een bereik voor vastgezette tabbladen {#choose-a-pinned-tab-scope}
 

@@ -16,7 +16,7 @@ C'est l'idée qu'Arc et Dia ont popularisée : la barre latérale contient des c
 
 - **Créez un favori** en faisant glisser un onglet dans la barre latérale, ou faites un clic droit sur un onglet et choisissez **Ajouter aux favoris** (l'intitulé devient **Ajouter à la barre de favoris** en mode Confortable). Utilisez **Ajouter à un dossier** pour le déposer directement dans un dossier.
 - **Organisez avec des dossiers.** Les favoris se rangent dans des dossiers, et vous pouvez créer un sous-dossier avec **Nouveau sous-dossier…**.
-- **Enregistrez une Split View comme un seul favori.** Depuis une Split View, **Ajouter le Split aux favoris** conserve les deux pages en une seule entrée qui rouvre la paire ensemble.
+- **Enregistrez une Split View comme un seul favori.** Choisissez **Ajouter le Split aux favoris** pour enregistrer toutes les pages de la Split View dans un seul favori. Ouvrez ce favori pour retrouver tous les volets ensemble.
 - **Gérez un favori** depuis son menu contextuel : **Copier le lien**, **Renommer…**, **Modifier…**, **Ouvrir dans un nouvel onglet**, **Ouvrir en Split View** et **Supprimer**.
 
 Les favoris sont limités à l'Espace dans lequel vous êtes. Chaque [Espace](/fr/spaces/) garde son propre ensemble, pour que les pages enregistrées d'un Espace professionnel n'encombrent pas un Espace personnel.
@@ -27,7 +27,7 @@ Les onglets épinglés occupent le haut de la barre latérale, en grille, pour l
 
 - **Épinglez un onglet** d'un clic droit en choisissant **Épingler**, ou en le faisant glisser dans la grille des épinglés. **Désépingler**, dans le même menu, le renvoie dans la liste des onglets.
 - **Réorganisez** les onglets épinglés en les faisant glisser dans la grille.
-- **Épinglez une Split View.** **Épingler le Split View** conserve la configuration à deux volets comme un seul élément épinglé qui rouvre les deux côtés ; **Désépingler la Split View** l'annule.
+- **Épinglez une Split View.** Choisissez **Épingler le Split View** pour garder tous les volets dans un seul élément épinglé. **Désépingler la Split View** la remet dans la liste des onglets.
 
 ## Choisir la portée des onglets épinglés {#choose-a-pinned-tab-scope}
 

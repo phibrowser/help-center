@@ -16,7 +16,7 @@ Esta es la idea que popularizaron Arc y Dia: la barra lateral contiene cosas viv
 
 - **Crea un marcador** arrastrando una pestaña a la barra lateral, o haz clic derecho en una pestaña y elige **Añadir a marcadores** (aparece como **Añadir a la barra de marcadores** en el modo Cómodo). Usa **Añadir a carpeta** para dejarlo directamente en una carpeta.
 - **Organiza con carpetas.** Los marcadores se anidan en carpetas, y puedes crear una subcarpeta con **Nueva carpeta anidada…**.
-- **Guarda una Vista dividida como un solo marcador.** Desde una Vista dividida, **Añadir vista dividida a marcadores** conserva ambas páginas como una sola entrada que reabre el par junto.
+- **Guarda una Vista dividida como un solo marcador.** Elige **Agregar vista dividida a marcadores** para guardar todas sus páginas en una sola entrada. Abre el marcador para volver a ver los paneles juntos.
 - **Administra un marcador** desde su menú contextual: **Copiar enlace**, **Renombrar…**, **Editar…**, **Abrir en nueva pestaña**, **Abrir como vista dividida** y **Eliminar**.
 
 Los marcadores están limitados al Espacio en el que estás. Cada [Espacio](/es/spaces/) mantiene su propio conjunto, así las páginas guardadas de un Espacio de trabajo no estorban en uno personal.
@@ -27,7 +27,7 @@ Las pestañas fijadas se sitúan en la parte superior de la barra lateral, en un
 
 - **Fija una pestaña** haciendo clic derecho en ella y eligiendo **Fijar**, o arrastrándola a la cuadrícula de fijadas. **Desfijar**, en el mismo menú, la devuelve a la lista de pestañas.
 - **Reordena** las pestañas fijadas arrastrándolas por la cuadrícula.
-- **Fija una vista dividida.** **Fijar vista dividida** conserva la disposición de dos paneles como un único elemento fijado que reabre ambos lados; **Desfijar vista dividida** lo deshace.
+- **Fija una Vista dividida.** Con **Fijar vista dividida**, los paneles quedan juntos como un solo elemento fijado. Elige **No fijar la vista dividida** para devolverla a la lista de pestañas.
 
 ## Elige el alcance de las pestañas fijadas {#choose-a-pinned-tab-scope}
 

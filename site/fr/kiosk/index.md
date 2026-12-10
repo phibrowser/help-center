@@ -1,5 +1,5 @@
 ---
-description: "Sachez quand utiliser une fenêtre Kiosk, changer de Profil, déplacer une page dans un Espace et choisir quels liens s'ouvrent dans Kiosk."
+description: "Découvrez quand utiliser une fenêtre Kiosk, comment changer de Profil, déplacer une page dans un Espace, choisir quels liens s'ouvrent dans Kiosk et restaurer une page archivée automatiquement."
 ---
 
 # Kiosk
@@ -67,6 +67,14 @@ Ouvrez **Paramètres → Navigation**, puis repérez **Kiosk**.
 - **Ouvrir Kiosk en cliquant sur un lien avec ⌘⌥ enfoncées** vous laisse maintenir Commande et Option en cliquant sur un lien dans Phi. Désactivez-le si vous ne voulez pas que ce geste ouvre un Kiosk.
 
 Ces réglages ne retirent pas l'élément **Ouvrir dans Kiosk** du menu contextuel d'un lien.
+
+## Archiver automatiquement les fenêtres Kiosk inactives {#automatically-archive-inactive-kiosk-windows}
+
+Ouvrez **Paramètres → Navigation → Kiosk**. Pour **Archiver les fenêtres Kiosk inactives après**, choisissez **1 heure**, **6 heures** ou **12 heures**. La valeur par défaut est **Désactivé**. Ce réglage s'applique à tous les Profils, indépendamment de [l'archivage des onglets](/fr/tab-management/#automatically-archive-inactive-tabs).
+
+Le délai commence lorsque vous passez à une autre fenêtre. Une fenêtre Kiosk qui diffuse du son, utilise le micro ou la caméra, ou partage l'écran reste ouverte tant que cette activité se poursuit. Une fois le délai d'inactivité écoulé, Phi ferme la fenêtre et enregistre la page dans l'Historique de ce Profil.
+
+Pour retrouver la page, ouvrez l'Historique dans le même Profil, sélectionnez **Archivés**, puis **Kiosk** dans le menu des filtres. Faites un clic droit sur l'entrée et choisissez **Restaurer**. La page se rouvre dans un onglet ordinaire d'un Espace.
 
 ## Pour continuer
 

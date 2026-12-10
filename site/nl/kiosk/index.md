@@ -1,5 +1,5 @@
 ---
-description: "Leer wanneer je een Kiosk-venster gebruikt, hoe je van Profiel wisselt, een pagina naar een Space verplaatst en kiest welke links in Kiosk openen."
+description: "Lees wanneer je een Kiosk-venster gebruikt, hoe je van Profiel wisselt, een pagina naar een Space verplaatst, kiest welke links in Kiosk openen en een automatisch gearchiveerde pagina terugzet."
 ---
 
 # Kiosk
@@ -67,6 +67,14 @@ Open **Instellingen → Navigatie** en ga naar **Kiosk**.
 - **Open Kiosk wanneer je met ⌘⌥ ingedrukt op een link klikt** laat je Command en Option ingedrukt houden terwijl je in Phi op een link klikt. Zet dit uit als je niet wilt dat dat gebaar een Kiosk opent.
 
 Deze schakelaars halen het onderdeel **Openen in Kiosk** niet uit het rechtsklikmenu van een link.
+
+## Inactieve Kiosk-vensters automatisch archiveren {#automatically-archive-inactive-kiosk-windows}
+
+Open **Instellingen → Navigatie → Kiosk** en stel **Archiveer inactieve Kiosk-vensters na** in op **1 uur**, **6 uur** of **12 uur**. De standaardwaarde is **Uit**. Deze instelling geldt voor alle Profielen en staat los van [het archiveren van tabbladen](/nl/tab-management/#automatically-archive-inactive-tabs).
+
+De wachttijd begint zodra je naar een ander venster overschakelt. Een Kiosk-venster blijft open zolang het geluid afspeelt, de microfoon of camera gebruikt of het scherm deelt. Zodra het venster lang genoeg inactief is, sluit Phi het en bewaart de pagina in de Geschiedenis van dat Profiel.
+
+Open de Geschiedenis in hetzelfde Profiel om de pagina terug te halen. Selecteer **Gearchiveerd** en kies **Kiosk** in het filtermenu. Klik met de rechtermuisknop op het item en kies **Zet terug**. De pagina opent als een gewoon tabblad in een Space.
 
 ## Volgende stappen
 

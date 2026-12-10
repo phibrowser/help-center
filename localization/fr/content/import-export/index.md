@@ -71,7 +71,7 @@ Phi peut exporter les favoris de l'**Espace actuel** vers un fichier HTML. Ouvre
 - Le fichier utilise le même format standard **Netscape bookmark** décrit plus haut ; il s'importe donc proprement dans Chrome, Safari, Firefox, Edge, ou de nouveau dans Phi via **Depuis un fichier**.
 - L'exportation couvre l'Espace où vous vous trouvez. Comme les favoris sont [propres à chaque Espace](/fr/bookmarks/), changez d'Espace et exportez de nouveau pour enregistrer le jeu d'un autre Espace.
 - **Exporter les favoris…** est grisé quand l'Espace actuel n'a aucun favori, et indisponible dans les Espaces de navigation privée (qui n'ont jamais d'arborescence de favoris).
-- Un favori [Split](/fr/layouts/), qui associe deux pages dans une seule entrée, est écrit comme deux entrées ordinaires pour que le format standard puisse le représenter.
+- Lorsque vous exportez un favori de [Split View](/fr/layouts/#split-view), ses deux premières pages figurent dans le fichier HTML sous forme d'entrées distinctes. Si le favori contient un troisième ou un quatrième volet, enregistrez chacune de ces pages comme favori individuel avant l'exportation pour l'inclure dans le fichier.
 
 ### L'aller-retour
 

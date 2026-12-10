@@ -34,9 +34,13 @@ Pour la façon dont les favoris s'ouvrent sur place comme des onglets, et pour �
 
 ## Split View
 
-La Split View place deux pages côte à côte dans la même fenêtre : utile pour lire et écrire en même temps, comparer deux pages, ou garder une documentation à côté d'une application web au lieu de faire des allers-retours.
+La Split View affiche de deux à quatre pages dans une même fenêtre, côte à côte sur une seule ligne ou les unes au-dessus des autres dans une seule colonne.
 
-Pour en créer une, faites un clic droit sur un onglet, un favori ou un onglet épinglé et choisissez **Ouvrir en Split View**, ou faites glisser un onglet sur la page actuelle. Vous pouvez aussi maintenir la touche **Option (⌥)** et cliquer sur un onglet épinglé, un favori ou un lien d'une page web. Phi l'ouvre à côté de l'onglet actuel, en Split View.
+- **À partir d'onglets ouverts.** Maintenez la touche Commande (⌘) enfoncée et cliquez sur un à trois autres onglets pour les sélectionner avec l'onglet actif. Faites un clic droit sur la sélection et choisissez **Ouvrir en Split View** pour placer les pages côte à côte. Pour ajouter un volet vide à côté d'un seul onglet, faites un clic droit sur l'onglet actif et choisissez **Ouvrir en Split View**.
+- **Par glisser-déposer.** Faites glisser un onglet vers le bord gauche ou droit de la page actuelle pour placer les pages côte à côte. Déposez-le sur le bord supérieur ou inférieur pour les empiler. Vous pouvez aussi maintenir la touche Option (⌥) enfoncée et cliquer sur un onglet épinglé, un favori ou un lien web compatible pour l'ouvrir à côté de la page actuelle.
+- **Ajouter un troisième ou un quatrième volet.** Faites glisser un autre onglet à l'une des extrémités de la Split View ou déposez-le sur **Ajouter ici** entre deux volets. Si vous le déposez au milieu d'un volet d'une Split View non épinglée, il remplace la page de ce volet.
+
+Faites glisser un séparateur pour redimensionner les volets. Pour changer leur disposition, faites un clic droit sur la Split View dans la barre latérale. Choisissez **Convertir en Split vertical** pour empiler les pages ou **Convertir en Split horizontal** pour les placer côte à côte.
 
 ## Les groupes d'onglets
 
@@ -48,4 +52,4 @@ Un partage des rôles simple : **la Split View sert à comparer et à mener plu
 
 ## L'assistant comprend votre disposition
 
-Quand vous discutez depuis une Split View, Phi peut utiliser le contexte des deux pages. Quand vous discutez depuis un groupe d'onglets, il peut utiliser le contexte du groupe entier : vous interrogez plusieurs pages liées sans avoir à expliquer votre installation. (Astuce : utilisez **ctrl+tab** pour parcourir vos onglets récents, et **ctrl+shift+tab** pour revenir en arrière.)
+Quand vous discutez depuis une Split View, Phi peut utiliser les pages qu'elle contient comme contexte. Depuis un Groupe d'onglets, Phi peut utiliser le groupe entier. Vous pouvez ainsi poser une question sur plusieurs pages liées sans avoir à expliquer votre organisation. Utilisez **ctrl+tab** pour parcourir vos onglets récents et **ctrl+shift+tab** pour revenir en arrière.

@@ -1,5 +1,5 @@
 ---
-description: "Selecteer meerdere tabbladen en bladwijzers in Phi Browser en sluit, orden, verplaats of kloon ze samen tussen Spaces."
+description: "Orden tabbladen en bladwijzers in je Spaces, bepaal wanneer Phi inactieve tabbladen archiveert en zet pagina's terug vanuit de Geschiedenis."
 ---
 
 # Tabbladen en bladwijzers beheren
@@ -13,7 +13,7 @@ Bouw een selectie op met een van deze toetsen:
 - **Klik met de Command-toets (⌘) ingedrukt** op een tabblad of bladwijzer om dat item aan de selectie toe te voegen of eruit te halen. Het actieve tabblad doet automatisch mee, dus met Command ingedrukt op een ander tabblad klikken selecteert ze allebei.
 - **Klik met de Shift-toets ingedrukt** op een ander item om de aaneengesloten reeks tussen dat item en je startpunt te selecteren.
 
-In de zijbalk kan een reeks zichtbare tabbladen, bladwijzers, bladwijzermappen en de inhoud van uitgeklapte groepen of mappen bevatten. Items die verborgen zitten in een ingeklapte groep of map doen niet mee. Een Split View telt als één zichtbaar item, zodat de twee panelen bij elkaar blijven.
+In de zijbalk kan een reeks zichtbare tabbladen, bladwijzers, bladwijzermappen en de inhoud van uitgeklapte groepen of mappen bevatten. Items die verborgen zitten in een ingeklapte groep of map doen niet mee. Een Split View telt als één zichtbaar item, zodat alle deelvensters bij elkaar blijven.
 
 In de lay-out Comfortabel werken dezelfde klikken met Command en Shift voor tabbladen in de horizontale tabbladstrook. Meerdere bladwijzers selecteren kan via de zijbalk in de lay-outs Gebalanceerd en Prestaties.
 
@@ -25,7 +25,7 @@ Klik met de rechtermuisknop op een gemarkeerd item om het batchmenu te openen. P
 | ----------------------------------------------- | --------------------------------------------------------------------------------------------- |
 | **Dupliceer tabbladen**                         | Opent kopieën van de geselecteerde pagina's in de huidige Space.                              |
 | **Kopieer links**                               | Kopieert de URL's van de geselecteerde pagina's als lijst.                                    |
-| **Open als split**                              | Zet precies twee geschikte geselecteerde items naast elkaar.                                  |
+| **Open als split**                              | Zet twee tot vier geschikte items uit de selectie naast elkaar.                               |
 | **Voeg toe aan bladwijzers / Voeg toe aan map** | Bewaart geselecteerde tabbladen, of ordent geselecteerde bladwijzers op de gekozen plek.      |
 | **Voeg tabbladen toe aan nieuwe groep**         | Maakt een Tabbladgroep van geschikte geselecteerde items.                                     |
 | **Verplaats tabbladen naar groep**              | Verplaatst geschikte geselecteerde items naar een bestaande Tabbladgroep.                     |
@@ -59,5 +59,17 @@ De huidige Space en Incognito-Spaces worden niet als bestemming aangeboden. De a
 ## Multi-selectie verlaten
 
 Druk op **Escape**, of klik normaal op een item om ernaar over te schakelen en de multi-selectie te verlaten. In de zijbalk maakt een klik op een leeg gebied de selectie ook leeg. De meeste batchacties heffen de selectie na afloop automatisch op.
+
+## Inactieve tabbladen automatisch archiveren {#automatically-archive-inactive-tabs}
+
+Open **Instellingen → Profielen**, selecteer een Profiel en stel **Archiveer tabbladen na** in op **12 uur**, **1 dag**, **3 dagen**, **7 dagen** of **30 dagen**. De standaardwaarde is **Uit**. Deze instelling geldt voor gewone tabbladen in alle Spaces van dat Profiel. Kiosk-vensters hebben [een eigen instelling](/nl/kiosk/#automatically-archive-inactive-kiosk-windows).
+
+De wachttijd begint zodra je archivering inschakelt. Gebruik je het tabblad daarna opnieuw, dan begint de wachttijd opnieuw te lopen. Phi controleert de tabbladen regelmatig. Het actieve tabblad, vastgezette tabbladen en pagina's die je op de plek van hun bladwijzer hebt geopend, blijven open. Een tabblad blijft ook open zolang het geluid afspeelt, de microfoon of camera gebruikt of het scherm deelt. Bij het archiveren slaat Phi Incognito-Spaces en agent-Spaces over.
+
+Zodra alle pagina's van een Split View voor archivering in aanmerking komen, archiveert Phi ze als één item. Sommige tijdelijke pagina's, waaronder de pagina Nieuw tabblad, sluiten zonder dat er een item in het archief komt.
+
+### Een gearchiveerd tabblad terugzetten {#restore-an-archived-tab}
+
+Open de Geschiedenis (`phi://history`) in hetzelfde Profiel en selecteer **Gearchiveerd**. Klik met de rechtermuisknop op een item en kies **Zet terug**. Phi opent de pagina opnieuw in de oorspronkelijke Space. Als die Space is verwijderd, kies je een andere Space binnen hetzelfde Profiel. Zet je een Split View terug, dan krijgen alle deelvensters hun oorspronkelijke volgorde en grootte terug.
 
 Meer over waar items leven, lees je in [Spaces en Profielen](/nl/spaces/). Hoe bladwijzers ter plekke openen en hoe vastgezette tabbladen zich gedragen, lees je in [Bladwijzers en vastgezette tabbladen](/nl/bookmarks/).

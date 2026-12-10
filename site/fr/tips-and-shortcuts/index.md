@@ -34,8 +34,8 @@ Modifiez les deux raccourcis d'ouverture dans un Espace dans **Paramètres → R
 ## Créer une Split View
 
 - Maintenez Option (⌥) et cliquez sur un autre onglet, un onglet au sein d'un groupe, un onglet épinglé, un favori ou un lien web éligible. Phi le place à côté de votre page actuelle.
-- Faites glisser un onglet seul, un onglet épinglé ou un favori vers le bord gauche ou droit de la page actuelle. Le côté choisi détermine où il apparaît.
-- Déposez un élément sur un volet d'une Split View existante non épinglée pour remplacer ce volet.
+- Faites glisser un onglet, un onglet épinglé ou un favori vers le bord gauche ou droit de la page pour placer les volets côte à côte, ou vers le bord supérieur ou inférieur pour les empiler.
+- Pour ajouter un troisième ou un quatrième volet, déposez un autre onglet à l'une des extrémités de la Split View ou sur **Ajouter ici** entre deux volets. Déposez-le au milieu d'un volet d'une Split View non épinglée pour remplacer la page de ce volet.
 
 ## Revenir à une URL enregistrée
 
@@ -58,7 +58,7 @@ Faites glisser un groupe d'onglets entier vers la zone des favoris pour le trans
 - Cliquez avec Commande (⌘) sur des onglets normaux et des favoris pour les sélectionner un par un.
 - Cliquez avec Maj (⇧) pour sélectionner une plage.
 - Les actions disponibles peuvent inclure la création d'un groupe d'onglets, l'ajout d'éléments à un dossier de favoris, leur déplacement ou leur clonage vers un autre Espace, et leur fermeture.
-- Faites glisser n'importe quel élément sélectionné pour déplacer toute la sélection. Les deux volets d'une Split View restent ensemble.
+- Faites glisser n'importe quel élément sélectionné pour déplacer toute la sélection. Tous les volets d'une Split View se déplacent ensemble.
 - Appuyez sur Échap pour annuler la sélection.
 
 ## Basculer, rechercher et copier
