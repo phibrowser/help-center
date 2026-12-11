@@ -31,7 +31,7 @@ Pinned tabs sit at the top of the sidebar in a grid, for the handful of pages yo
 
 ## Content aware tab preview {#content-aware-tab-preview}
 
-Hover over a pinned tab or bookmark for a supported site to see recent activity, even when the tab is closed. Phi uses the saved URL and the account you're signed in to in the current Profile. Click an item in the card to open it in that pinned tab or bookmark.
+For a supported site, hover over its pinned tab or its bookmark in the sidebar to see recent activity, even when the tab is closed. A pinned or bookmarked Split View shows a preview of its panes. Phi uses the saved URL and the account you're signed in to in the current Profile. Click an item in the card to open it in that pinned tab or bookmark.
 
 | Site            | What the card shows                                           |
 | --------------- | ------------------------------------------------------------- |
