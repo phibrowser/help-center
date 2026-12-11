@@ -16,7 +16,7 @@ Dit is het idee dat Arc en Dia populair maakten: de zijbalk bevat levende dingen
 
 - **Maak een bladwijzer** door een tabblad naar de zijbalk te slepen, of klik met de rechtermuisknop op een tabblad en kies **Voeg toe aan bladwijzers** (in de lay-out Comfortabel staat er **Voeg toe aan bladwijzerbalk**). Gebruik **Voeg toe aan map** om hem direct in een map te plaatsen.
 - **Orden met mappen.** Bladwijzers nestelen in mappen, en met **Nieuwe submap…** maak je een map binnen een map.
-- **Bewaar een split als één bladwijzer.** Vanuit een Split View bewaart **Voeg split toe aan bladwijzers** beide pagina's als één item dat het paar samen weer opent.
+- **Bewaar een split als één bladwijzer.** Kies **Voeg split toe aan bladwijzers** om alle pagina's van de Split View in één bladwijzer te bewaren. Open de bladwijzer om alle deelvensters samen weer te openen.
 - **Beheer een bladwijzer** via zijn rechtsklikmenu: **Kopieer link**, **Wijzig naam…**, **Wijzig…**, **Open in nieuw tabblad**, **Open als split** en **Verwijder**.
 
 Bladwijzers horen bij de Space waarin je zit. Elke [Space](/nl/spaces/) houdt zijn eigen set bij, zodat de bewaarde pagina's van een werk-Space een persoonlijke Space niet vervuilen.
@@ -27,7 +27,24 @@ Vastgezette tabbladen staan boven in de zijbalk in een raster, voor het handjevo
 
 - **Zet een tabblad vast** door er met de rechtermuisknop op te klikken en **Zet vast** te kiezen, of door het naar het raster met vastgezette tabbladen te slepen. **Maak los** in hetzelfde menu zet het terug in de tabbladlijst.
 - **Herschik** vastgezette tabbladen door ze binnen het raster te verslepen.
-- **Zet een split vast.** **Zet split vast** bewaart een opstelling met twee panelen als één vastgezet item dat beide kanten weer opent; **Maak split los** draait dat terug.
+- **Zet een split vast.** Met **Zet split vast** blijven alle deelvensters als één vastgezet item bij elkaar. Kies **Maak split los** om de Split View terug te zetten in de tabbladlijst.
+
+## Tabbladvoorbeeld op basis van inhoud {#content-aware-tab-preview}
+
+Houd de aanwijzer op het vastgezette tabblad van een ondersteunde site of op de bladwijzer van die site in de zijbalk. Zo zie je de recente activiteit, ook als het tabblad gesloten is. Bij een Split View die je hebt vastgezet of als bladwijzer hebt bewaard, zie je een voorbeeld van de deelvensters. Phi gebruikt de bewaarde URL en het account waarmee je in het huidige Profiel bent ingelogd. Klik op een item in de kaart om het in dat vastgezette tabblad of die bladwijzer te openen.
+
+| Site            | Wat je op de kaart ziet                                                        |
+| --------------- | ------------------------------------------------------------------------------ |
+| Gmail           | Ongelezen berichten in de inbox van het account dat in de bewaarde URL staat.  |
+| Google Calendar | Lopende en komende afspraken op een tijdlijn van zes uur voor vandaag.         |
+| Linear          | Openstaande issues die aan jou zijn toegewezen of die je zelf hebt aangemaakt. |
+| Notion          | Onlangs bezochte pagina's, gegroepeerd per werkruimte.                         |
+
+Als de knop **+** beschikbaar is, kun je daarmee een e-mail opstellen in Gmail, een afspraak maken in Google Calendar of een nieuwe pagina beginnen in Notion.
+
+Een vastgezet Gmail-tabblad toont een rode stip voor ongelezen berichten die je in het afgelopen uur hebt ontvangen. Op een vastgezet Google Calendar-tabblad verschijnt een stip voor afspraken die binnen het komende uur beginnen. In de zijbalk kan onder de titel van een Gmail-, Google Calendar- of Linear-bladwijzer activiteit verschijnen als die bladwijzer niet is geselecteerd.
+
+Open **Instellingen → Geavanceerd → Tabbladvoorbeeld op basis van inhoud** om te kiezen welke sites Phi controleert. Alle vier staan standaard aan. Als je een site uitzet, controleert Phi die site niet meer op activiteit voor de voorbeelden. Zet **Toon activiteitsstippen op vastgezette tabbladen** uit om de rode stippen te verbergen. Voor de kaarten vind je onder **Instellingen → Geavanceerd** een aparte schakelaar, **Toon een voorbeeldkaart wanneer je de aanwijzer op een tabblad houdt**. Als je die uitzet, blijft de activiteit in de zijbalk zichtbaar.
 
 ## Kies een bereik voor vastgezette tabbladen {#choose-a-pinned-tab-scope}
 

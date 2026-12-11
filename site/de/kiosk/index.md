@@ -1,5 +1,5 @@
 ---
-description: "Erfahre, wann sich ein Kiosk-Fenster eignet, wie du das Profil wechselst, eine Seite in einen Space bewegst und festlegst, welche Links sich in Kiosk öffnen."
+description: "Erfahre, wann sich ein Kiosk-Fenster eignet, wie du das Profil wechselst, eine Seite in einen Space verschiebst, Links in Kiosk öffnen lässt und eine automatisch archivierte Seite wiederherstellst."
 ---
 
 # Kiosk
@@ -67,6 +67,14 @@ Die Seite wird zu einem regulären Tab im ausgewählten Space. Beim Bewegen in e
 - **Kiosk öffnen, wenn Links mit gedrücktem ⌘⌥ angeklickt werden** lässt dich Befehlstaste und Wahltaste gedrückt halten, während du in Phi auf einen Link klickst. Schalte es aus, wenn diese Geste keinen Kiosk öffnen soll.
 
 Diese Schalter entfernen nicht den Eintrag **In Kiosk öffnen** aus dem Kontextmenü eines Links.
+
+## Inaktive Kiosk-Fenster automatisch archivieren {#automatically-archive-inactive-kiosk-windows}
+
+Öffne **Einstellungen → Navigation → Kiosk** und wähle unter **Inaktive Kiosk-Fenster archivieren nach** eine Dauer von **1 Stunde**, **6 Stunden** oder **12 Stunden**. Die Voreinstellung ist **Aus**. Die Einstellung gilt für alle Profile, unabhängig von der [Archivierung von Tabs](/de/tab-management/#automatically-archive-inactive-tabs).
+
+Die Frist beginnt, wenn du das Kiosk-Fenster verlässt. Solange es Audio wiedergibt, das Mikrofon oder die Kamera verwendet oder den Bildschirm teilt, bleibt es geöffnet. Ist das Fenster lange genug inaktiv, schließt Phi es und speichert die Seite im Verlauf des zugehörigen Profils.
+
+Um die Seite wieder zu öffnen, öffne im selben Profil den Verlauf, wähle **Archiviert** und im Filtermenü **Kiosk**. Klicke mit der rechten Maustaste auf den Eintrag und wähle **Wiederherstellen**. Die Seite öffnet sich als normaler Tab in einem Space.
 
 ## Nächste Schritte
 

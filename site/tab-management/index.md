@@ -1,5 +1,5 @@
 ---
-description: "Select multiple tabs and bookmarks in Phi Browser, then close, organize, move, or clone them together across Spaces."
+description: "Organize tabs and bookmarks across Spaces, set when Phi archives inactive tabs, and restore pages from History."
 ---
 
 # Managing Tabs & Bookmarks
@@ -13,7 +13,7 @@ Use either modifier to build a selection:
 - **Command-click (⌘-click)** a tab or bookmark to add or remove that item from the selection. The active tab is included automatically, so Command-clicking another tab selects both.
 - **Shift-click** another item to select the continuous range between it and your starting point.
 
-In the sidebar, a range can include visible tabs, bookmarks, bookmark folders, and expanded group or folder contents. Items hidden inside a collapsed group or folder are not included. A Split View is treated as one visible item, so its two panes stay together.
+In the sidebar, a range can include visible tabs, bookmarks, bookmark folders, and expanded group or folder contents. Items hidden inside a collapsed group or folder are not included. A Split View is treated as one visible item, so all its panes stay together.
 
 In Comfortable layout, the same Command-click and Shift-click gestures work for tabs in the horizontal tab strip. Bookmark multi-selection is available from the sidebar in Balanced and Performance layouts.
 
@@ -25,7 +25,7 @@ Right-click any highlighted item to open the batch menu. Phi adapts the availabl
 | ----------------------------------- | --------------------------------------------------------------------------------- |
 | **Duplicate Tabs**                  | Opens copies of the selected pages in the current Space.                          |
 | **Copy Links**                      | Copies the selected page URLs as a list.                                          |
-| **Open as Split**                   | Places exactly two compatible selected items side by side.                        |
+| **Open as Split**                   | Places two to four compatible selected items side by side.                        |
 | **Add to Bookmark / Add to Folder** | Saves selected tabs, or organizes selected bookmarks in the chosen location.      |
 | **Add Tabs to New Group**           | Creates a Tab Group from compatible selected items.                               |
 | **Move Tabs to Group**              | Moves compatible selected items into an existing Tab Group.                       |
@@ -59,5 +59,17 @@ The current Space and Incognito Spaces are not offered as destinations. Space tr
 ## Leave multi-selection
 
 Press **Escape**, or click an item normally to switch to it and leave multi-selection. In the sidebar, clicking an empty area also clears the selection. Completing most batch actions clears it automatically.
+
+## Automatically archive inactive tabs
+
+Open **Settings → Profiles**, select a Profile, and set **Archive tabs after** to **12 hours**, **1 day**, **3 days**, **7 days**, or **30 days**. The default is **Off**. The setting applies to regular tabs across that Profile's Spaces. Kiosk windows have [their own setting](/kiosk/#automatically-archive-inactive-kiosk-windows).
+
+The interval starts when you turn archiving on or last use the tab, whichever is later. Phi checks periodically and keeps the active tab, pinned tabs, and tabs opened in place from bookmarks. Tabs playing audio, using the microphone or camera, or sharing the screen also stay open while in use. Archiving skips Incognito and agent Spaces.
+
+Phi archives a Split View as one entry once all its pages are eligible. Some temporary pages, including the New Tab page, close without an archive entry.
+
+### Restore an archived tab
+
+Open History (`phi://history`) in the same Profile and select **Archived**. Right-click an entry and choose **Restore**. Phi reopens the page in its original Space. If that Space was deleted, choose another Space in the same Profile. Restoring a Split View brings back its pane order and sizes.
 
 For more about where items live, see [Spaces & Profiles](/spaces/). To learn how bookmarks open in place and how pinned tabs behave, see [Bookmarks & Pinned Tabs](/bookmarks/).

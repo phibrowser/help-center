@@ -34,8 +34,8 @@ Cambia los dos atajos para abrir en un Espacio en **Configuración → Atajos �
 ## Crear una Vista dividida
 
 - Mantén presionada la tecla Opción (⌥) y haz clic en otra pestaña, una pestaña dentro de un grupo, una pestaña fijada, un marcador o un enlace web compatible. Phi lo coloca junto a tu página actual.
-- Arrastra una sola pestaña, una pestaña fijada o un marcador al lado izquierdo o derecho de la página actual. El lado que elijas decide dónde aparece.
-- Suelta un elemento sobre un panel de una Vista dividida existente sin fijar para reemplazar ese panel.
+- Arrastra una pestaña, una pestaña fijada o un marcador al borde izquierdo o derecho de la página para colocar los paneles uno al lado de otro, o al borde superior o inferior para apilarlos.
+- Para agregar un tercer o cuarto panel, suelta otra pestaña en cualquiera de los extremos de la Vista dividida o sobre **Agregar aquí**, entre dos paneles. Suéltala en el centro de un panel de una Vista dividida sin fijar para reemplazar esa página.
 
 ## Volver a una URL guardada
 
@@ -58,7 +58,7 @@ Arrastra un Grupo de pestañas completo al área de marcadores para convertirlo 
 - Haz clic con Comando (⌘) en pestañas normales y marcadores para seleccionarlos uno a uno.
 - Haz clic con Mayúsculas (⇧) para seleccionar un rango.
 - Las acciones disponibles pueden incluir crear un Grupo de pestañas, añadir elementos a una carpeta de marcadores, moverlos o clonarlos a otro Espacio, y cerrarlos.
-- Arrastra cualquier elemento seleccionado para mover la selección completa. Los dos lados de una Vista dividida permanecen juntos.
+- Arrastra cualquier elemento seleccionado para mover la selección completa. Todos los paneles de una Vista dividida se mueven juntos.
 - Presiona Esc para borrar la selección.
 
 ## Cambia, busca y copia

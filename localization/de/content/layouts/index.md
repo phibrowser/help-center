@@ -34,9 +34,13 @@ Wie Lesezeichen sich an Ort und Stelle als Tabs öffnen und wie du Seiten anheft
 
 ## Split View
 
-Split View stellt zwei Seiten nebeneinander im selben Fenster dar. Das ist praktisch, um gleichzeitig zu lesen und zu schreiben, zwei Seiten zu vergleichen oder Dokumentation neben einer Web-App zu behalten, statt hin und her zu springen.
+Split View zeigt zwei bis vier Seiten in einem Fenster, entweder nebeneinander in einer Reihe oder untereinander in einer Spalte.
 
-Zum Erstellen klickst du mit der rechten Maustaste auf einen Tab, ein Lesezeichen oder einen angehefteten Tab und wählst **Als Split öffnen**, oder du ziehst einen Tab auf die aktuelle Seite. Du kannst auch die **Wahltaste (⌥)** gedrückt halten und auf einen angehefteten Tab, ein Lesezeichen oder einen Link auf einer Webseite klicken. Phi öffnet das Ziel neben dem aktuellen Tab in Split View.
+- **Mit geöffneten Tabs beginnen.** Klicke bei gedrückter Befehlstaste (⌘) auf bis zu drei weitere Tabs, um sie gemeinsam mit dem aktiven Tab auszuwählen. Klicke mit der rechten Maustaste auf die Auswahl und wähle **Als Split öffnen**, um die Seiten nebeneinander anzuordnen. Für einen leeren Bereich neben einem einzelnen Tab klicke mit der rechten Maustaste auf den aktiven Tab und wähle **Als Split öffnen**.
+- **Einen Tab auf die Seite ziehen.** Ziehe einen Tab an den linken oder rechten Rand der aktuellen Seite, um die Seiten nebeneinander anzuordnen. Am oberen oder unteren Rand ordnest du sie untereinander an. Du kannst auch bei gedrückter Wahltaste (⌥) auf einen angehefteten Tab, ein Lesezeichen oder einen geeigneten Weblink klicken, um das Ziel neben der aktuellen Seite zu öffnen.
+- **Einen dritten oder vierten Bereich hinzufügen.** Ziehe einen weiteren Tab an eines der beiden Enden der Split View oder lege ihn zwischen zwei Bereichen auf **Hier hinzufügen** ab. Legst du ihn in der Mitte eines Bereichs einer nicht angehefteten Split View ab, ersetzt er die dort angezeigte Seite.
+
+Ziehe an einer Trennlinie, um die Größe der Bereiche zu ändern. Für eine andere Anordnung klicke mit der rechten Maustaste auf die Split View in der Seitenleiste. Wähle **In vertikalen Split umwandeln**, um die Seiten untereinander anzuordnen, oder **In horizontalen Split umwandeln**, um sie nebeneinander anzuordnen.
 
 ## Tab-Gruppen
 
@@ -48,4 +52,4 @@ Eine einfache Arbeitsteilung: **Split View ist für Vergleich und Multitasking d
 
 ## Der Assistent versteht dein Layout
 
-Wenn du aus einem Split View heraus chattest, kann Phi Kontext von beiden Seiten nutzen. Wenn du aus einer Tab-Gruppe heraus chattest, kann es Kontext aus der ganzen Gruppe nutzen. Du kannst also über zusammengehörige Seiten hinweg fragen, ohne deinen Aufbau zu erklären. (Tipp: Mit **ctrl+tab** blätterst du durch deine letzten Tabs, mit **ctrl+shift+tab** gehst du zurück.)
+Wenn du aus einer Split View heraus chattest, kann Phi die darin geöffneten Seiten als Kontext nutzen. Wenn du aus einer Tab-Gruppe heraus chattest, kann Phi den Kontext der ganzen Gruppe nutzen. So kannst du Fragen zu zusammengehörigen Seiten stellen, ohne deinen Aufbau zu erklären. Mit **ctrl+tab** blätterst du durch deine letzten Tabs, mit **ctrl+shift+tab** gehst du zurück.

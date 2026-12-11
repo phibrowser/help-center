@@ -34,9 +34,13 @@ For how bookmarks open in place as tabs, and how to pin and organize pages, see 
 
 ## Split View
 
-Split View places two pages side by side in the same window, which is useful for reading and writing at once, comparing two pages, or keeping documentation next to a web app instead of jumping back and forth.
+Split View shows two to four pages in one window, arranged side by side in a single row or stacked in a single column.
 
-To create one, right-click a tab, bookmark, or pinned tab and choose **Open as Split**, or drag a tab onto the current page. You can also hold **Option (⌥)** and click a pinned tab, bookmark, or link on a webpage. Phi opens it beside the current tab in Split View.
+- **Start with open tabs.** With one tab active, Command-click (⌘-click) up to three other tabs. Right-click the selection and choose **Open as Split** to place the pages side by side. To add a blank pane beside a single tab, right-click the active tab and choose **Open as Split**.
+- **Start by dragging.** Drag a tab to the left or right edge of the current page to put the pages side by side. Drop it at the top or bottom edge to stack them. You can also Option-click (⌥-click) a pinned tab, bookmark, or eligible web link to open it beside the current page.
+- **Add a third or fourth pane.** Drag another tab to either end of the Split View, or drop it on **Add Here** between two panes. Dropping it in the middle of a pane in an unpinned Split View replaces that page.
+
+Drag a divider to resize the panes. To switch between rows and columns, right-click the Split View in the sidebar and choose **Convert to Vertical Split** to stack the pages or **Convert to Horizontal Split** to place them side by side.
 
 ## Tab Groups
 
@@ -48,4 +52,4 @@ A simple split of responsibilities: **Split View is for comparison and multitask
 
 ## The assistant understands your layout
 
-When you chat from a Split View, Phi can use context from both pages. When you chat from a Tab Group, it can use context from the whole group, so you can ask across related pages without explaining your setup. (Tip: use **ctrl+tab** to cycle through your recent tabs, and **ctrl+shift+tab** to go back.)
+When you chat from a Split View, Phi can use the Split View as context. When you chat from a Tab Group, it can use context from the whole group, so you can ask across related pages without explaining your setup. (Tip: use **ctrl+tab** to cycle through your recent tabs, and **ctrl+shift+tab** to go back.)

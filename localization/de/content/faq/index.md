@@ -115,7 +115,7 @@ Lesezeichen gelten immer pro Space, und jeder Space hat seinen eigenen Satz. Ang
 :::
 
 ::: details Wie hefte ich einen Tab an oder löse ihn wieder?
-Klicke mit der rechten Maustaste auf einen Tab und wähle **Anheften**, oder ziehe ihn in das Raster der angehefteten Tabs oben in der Seitenleiste. **Tab lösen** bringt ihn zurück in die Tab-Liste. Angeheftete Tabs kannst du durch Ziehen umsortieren, und mit **Split anheften** behältst du eine Anordnung aus zwei Seiten als ein einziges angeheftetes Element.
+Klicke mit der rechten Maustaste auf einen Tab und wähle **Anheften**, oder ziehe ihn in das Raster der angehefteten Tabs oben in der Seitenleiste. **Tab lösen** bringt ihn zurück in die Tab-Liste. Angeheftete Tabs kannst du durch Ziehen umsortieren. Mit **Split anheften** behältst du eine ganze Split View als ein angeheftetes Element.
 :::
 
 ::: details Wie bringe ich einen angehefteten Tab oder ein Lesezeichen zurück zur ursprünglichen Seite?
@@ -129,15 +129,15 @@ Ja. Phi folgt derselben Grundidee einer lebendigen Seitenleiste, in der gespeich
 ## Split View & Tab-Gruppen
 
 ::: details Wie hängen Tabs, Split View und Tab-Gruppen zusammen?
-Tabs sind deine aktuellen Seiten. Split View stellt zwei Seiten nebeneinander. Tab-Gruppen sammeln zusammengehörige Seiten nach Projekt oder Thema.
+Tabs sind deine aktuellen Seiten. Split View zeigt bis zu vier Seiten in einem Fenster. Tab-Gruppen sammeln zusammengehörige Seiten nach Projekt oder Thema.
 :::
 
 ::: details Was ist Split View?
-Mit Split View stellst du zwei Seiten nebeneinander in dasselbe Phi-Fenster. Das ist praktisch, um gleichzeitig zu lesen und zu schreiben, zwei Seiten zu vergleichen oder Dokumentation neben einer Web-App zu behalten.
+Split View zeigt zwei bis vier Seiten neben- oder untereinander. So hast du beim Schreiben deinen Entwurf, das Quellenmaterial und eine Seite zum Nachschlagen gleichzeitig vor dir.
 :::
 
 ::: details Wie erstelle ich eine Split View?
-Klicke mit der rechten Maustaste auf einen Tab, ein Lesezeichen oder einen angehefteten Tab und wähle **Als Split öffnen**, oder ziehe einen Tab auf die aktuelle Seite. Du kannst auch die **Wahltaste (⌥)** gedrückt halten und auf einen angehefteten Tab, ein Lesezeichen oder einen Link auf einer Webseite klicken. Phi öffnet das Ziel neben dem aktuellen Tab in Split View.
+Wähle zwei bis vier Tabs aus, klicke mit der rechten Maustaste auf die Auswahl und wähle **Als Split öffnen**. Einen geeigneten Link kannst du bei gedrückter Wahltaste (⌥) anklicken, um ihn neben der aktuellen Seite zu öffnen. Wie du weitere Bereiche hinzufügst oder ihre Größe änderst, steht unter [Split View](/de/layouts/#split-view).
 :::
 
 ::: details Was sind Tab-Gruppen?
@@ -149,7 +149,7 @@ Sie sind füreinander gemacht: Du kannst Split View innerhalb einer Gruppe nutze
 :::
 
 ::: details Kann der Assistent eine Split View oder eine ganze Tab-Gruppe verstehen?
-Ja. Chattest du aus einer Split View, kann Phi Kontext von beiden Seiten nutzen; aus einer Tab-Gruppe heraus den Kontext der ganzen Gruppe. Du kannst also über zusammengehörige Seiten hinweg fragen, ohne dein Setup zu erklären.
+Ja. Wenn du aus einer Split View heraus chattest, kannst du Fragen zu den darin geöffneten Seiten stellen. Du kannst auch eine ganze Tab-Gruppe anhängen und Fragen zu den zusammengehörigen Seiten stellen.
 :::
 
 ::: details Sind Tab-Gruppen dasselbe wie Lesezeichen?

@@ -115,7 +115,7 @@ Los marcadores son siempre por Espacio, y cada Espacio mantiene su propio conjun
 :::
 
 ::: details ¿Cómo fijo o desfijo una pestaña?
-Haz clic derecho en una pestaña y elige **Fijar**, o arrástrala a la cuadrícula de fijadas en la parte superior de la barra lateral. **Desfijar** la devuelve a la lista de pestañas. Puedes reordenar las pestañas fijadas arrastrándolas, y usar **Fijar vista dividida** para conservar una disposición de dos paneles como un solo elemento fijado.
+Haz clic derecho en una pestaña y elige **Fijar**, o arrástrala a la cuadrícula de pestañas fijadas en la parte superior de la barra lateral. **No fijar** la devuelve a la lista de pestañas. Puedes reordenar las pestañas fijadas arrastrándolas y usar **Fijar vista dividida** para conservar una Vista dividida como un solo elemento fijado.
 :::
 
 ::: details ¿Cómo devuelvo una pestaña fijada o un marcador a su página original?
@@ -129,15 +129,15 @@ Sí. Phi usa la misma idea general de barra lateral viva, donde las páginas gua
 ## Vista dividida y Grupos de pestañas
 
 ::: details ¿Cómo debería pensar en las pestañas, la Vista dividida y los Grupos de pestañas?
-Las pestañas son tus páginas actuales. La Vista dividida coloca dos páginas una junto a otra. Los Grupos de pestañas reúnen páginas relacionadas por proyecto o por tema.
+Las pestañas son tus páginas actuales. La Vista dividida muestra hasta cuatro páginas en una ventana. Los Grupos de pestañas reúnen páginas relacionadas por proyecto o por tema.
 :::
 
 ::: details ¿Qué es la Vista dividida?
-La Vista dividida te permite colocar dos páginas una al lado de la otra dentro de la misma ventana de Phi, útil para leer y escribir a la vez, comparar dos páginas o tener la documentación junto a una aplicación web.
+La Vista dividida muestra de dos a cuatro páginas, una al lado de otra o una encima de otra. Así puedes tener a la vista un borrador, tus fuentes y una página de consulta mientras escribes.
 :::
 
 ::: details ¿Cómo creo una Vista dividida?
-Haz clic derecho en una pestaña, un marcador o una pestaña fijada y elige **Abrir como vista dividida**, o arrastra una pestaña sobre la página actual. También puedes mantener presionada la tecla **Opción (⌥)** y hacer clic en una pestaña fijada, un marcador o un enlace de una página web. Phi lo abre junto a la pestaña actual en Vista dividida.
+Selecciona de dos a cuatro pestañas, haz clic derecho en la selección y elige **Abrir en vista dividida**. Si quieres empezar con un enlace compatible, haz clic en él mientras mantienes presionada la tecla Opción (⌥) para abrirlo junto a la página actual. Consulta [Vista dividida](/es/layouts/#vista-dividida) para ver cómo agregar paneles o cambiar su tamaño.
 :::
 
 ::: details ¿Qué son los Grupos de pestañas?
@@ -149,7 +149,7 @@ Están diseñados para complementarse: puedes usar la Vista dividida dentro de u
 :::
 
 ::: details ¿Puede el asistente entender una Vista dividida o un Grupo de pestañas completo?
-Sí. Cuando chateas desde una Vista dividida, Phi puede usar el contexto de ambas páginas; desde un Grupo de pestañas, puede usar el contexto de todo el grupo, así que puedes preguntar sobre páginas relacionadas sin explicar tu configuración.
+Sí. Cuando chateas desde una Vista dividida, puedes hacer preguntas sobre las páginas que contiene. También puedes adjuntar un Grupo de pestañas completo para consultar varias páginas relacionadas a la vez.
 :::
 
 ::: details ¿Son los Grupos de pestañas lo mismo que los marcadores?

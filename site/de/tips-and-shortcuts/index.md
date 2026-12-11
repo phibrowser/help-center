@@ -34,8 +34,8 @@ Die beiden Kurzbefehle zum Öffnen in einem Space kannst du unter **Einstellunge
 ## Split View erstellen
 
 - Halte die Wahltaste (⌥) gedrückt und klicke auf einen anderen Tab, einen Tab in einer Gruppe, einen angehefteten Tab, ein Lesezeichen oder einen geeigneten Weblink. Phi platziert die Seite neben deiner aktuellen.
-- Ziehe einen einzelnen Tab, einen angehefteten Tab oder ein Lesezeichen an die linke oder rechte Seite der aktuellen Seite. Die gewählte Seite bestimmt, wo er erscheint.
-- Lege ein Element auf einem Bereich eines bestehenden, nicht angehefteten Split View ab, um diesen Bereich zu ersetzen.
+- Ziehe einen Tab, einen angehefteten Tab oder ein Lesezeichen an den linken oder rechten Rand der Seite, um die Bereiche nebeneinander anzuordnen. Am oberen oder unteren Rand ordnest du sie untereinander an.
+- Um einen dritten oder vierten Bereich hinzuzufügen, lege einen weiteren Tab an einem der beiden Enden der Split View oder zwischen zwei Bereichen auf **Hier hinzufügen** ab. In der Mitte eines Bereichs einer nicht angehefteten Split View ersetzt er die dort angezeigte Seite.
 
 ## Zur gesicherten URL zurückkehren
 
@@ -58,7 +58,7 @@ Ziehe eine ganze Tab-Gruppe in den Lesezeichenbereich, um sie in einen Lesezeich
 - Klicke bei gedrückter Befehlstaste (⌘) auf reguläre Tabs und Lesezeichen, um sie einzeln auszuwählen.
 - Klicke bei gedrückter Umschalttaste (⇧), um einen Bereich auszuwählen.
 - Zu den möglichen Aktionen gehören: eine Tab-Gruppe erstellen, Elemente zu einem Lesezeichenordner hinzufügen, sie in einen anderen Space bewegen oder klonen und sie schließen.
-- Ziehe ein beliebiges ausgewähltes Element, um die ganze Auswahl zu bewegen. Die beiden Seiten eines Split View bleiben zusammen.
+- Ziehe ein beliebiges ausgewähltes Element, um die ganze Auswahl zu bewegen. Alle Bereiche einer Split View bewegen sich gemeinsam.
 - Drücke die Esc-Taste, um die Auswahl aufzuheben.
 
 ## Wechseln, suchen und kopieren

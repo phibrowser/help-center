@@ -16,7 +16,7 @@ Das ist die Idee, die Arc und Dia populär gemacht haben: Die Seitenleiste enth�
 
 - **Lege ein Lesezeichen an**, indem du einen Tab in die Seitenleiste ziehst, oder klicke mit der rechten Maustaste auf einen Tab und wähle **Zu Lesezeichen hinzufügen** (im Modus „Komfortabel“ heißt es **Zur Lesezeichenleiste hinzufügen**). Mit **Zu Ordner hinzufügen** legst du es direkt in einem Ordner ab.
 - **Organisiere mit Ordnern.** Lesezeichen lassen sich in Ordnern verschachteln, und mit **Neuer Unterordner…** legst du einen Unterordner an.
-- **Sichere einen Split als ein Lesezeichen.** Aus einer Split View heraus behält **Split zu Lesezeichen hinzufügen** beide Seiten als einen einzigen Eintrag, der das Paar gemeinsam wieder öffnet.
+- **Sichere einen Split als ein Lesezeichen.** Wähle **Split zu Lesezeichen hinzufügen**, um alle Seiten der Split View in einem Eintrag zu speichern. Öffnest du das Lesezeichen, erscheinen die Bereiche wieder zusammen.
 - **Verwalte ein Lesezeichen** über sein Kontextmenü: **Link kopieren**, **Umbenennen…**, **Bearbeiten…**, **In neuem Tab öffnen**, **Als Split öffnen** und **Löschen**.
 
 Lesezeichen gelten für den Space, in dem du bist. Jeder [Space](/de/spaces/) führt seinen eigenen Satz, damit die gespeicherten Seiten eines Arbeits-Space keinen privaten Space vollstellen.
@@ -27,7 +27,24 @@ Angeheftete Tabs sitzen oben in der Seitenleiste in einem Raster, für die Handv
 
 - **Hefte einen Tab an**, indem du ihn mit der rechten Maustaste anklickst und **Anheften** wählst oder ihn ins Raster der angehefteten Tabs ziehst. **Tab lösen** im selben Menü bringt ihn zurück in die Tab-Liste.
 - **Ordne** angeheftete Tabs neu, indem du sie im Raster verschiebst.
-- **Hefte einen Split an.** **Split anheften** erhält eine Anordnung aus zwei Bereichen als einzelnes angeheftetes Element, das beide Seiten wieder öffnet; **Split lösen** macht das rückgängig.
+- **Hefte einen Split an.** Mit **Split anheften** bleiben alle Bereiche als ein angeheftetes Element zusammen. Mit **Split lösen** verschiebst du die Split View zurück in die Tab-Liste.
+
+## Inhaltsbasierte Tab-Vorschau {#content-aware-tab-preview}
+
+Bewege den Mauszeiger bei einer unterstützten Website über ihren angehefteten Tab oder über ihr Lesezeichen in der Seitenleiste. So siehst du die letzten Aktivitäten auch bei geschlossenem Tab. Bei einer angehefteten oder als Lesezeichen gespeicherten Split View zeigt die Vorschau die einzelnen Bereiche. Phi verwendet dafür die gespeicherte URL und das Konto, mit dem du im aktuellen Profil angemeldet bist. Klicke auf einen Eintrag in der Vorschaukarte, um ihn direkt im angehefteten Tab oder im Lesezeichen zu öffnen.
+
+| Website         | Was die Karte zeigt                                                                                 |
+| --------------- | --------------------------------------------------------------------------------------------------- |
+| Gmail           | Ungelesene Nachrichten im Posteingang des Kontos aus der gespeicherten URL.                         |
+| Google Calendar | Laufende und anstehende Termine auf einer Zeitleiste, die sechs Stunden des heutigen Tages abdeckt. |
+| Linear          | Offene Issues, die dir zugewiesen sind oder die du erstellt hast.                                   |
+| Notion          | Zuletzt besuchte Seiten, nach Workspace gruppiert.                                                  |
+
+Wenn die Schaltfläche **+** angezeigt wird, kannst du darüber in Gmail eine E-Mail verfassen, in Google Calendar einen Termin erstellen oder in Notion eine neue Seite anlegen.
+
+Angeheftete Gmail-Tabs zeigen einen roten Punkt, wenn eine in der letzten Stunde eingegangene Nachricht noch ungelesen ist. Bei angehefteten Google-Calendar-Tabs weist der Punkt auf Termine hin, die in der nächsten Stunde beginnen. Bei einem nicht ausgewählten Lesezeichen für Gmail, Google Calendar oder Linear können Aktivitäten in der Seitenleiste unter dem Titel stehen.
+
+Unter **Einstellungen → Erweitert → Inhaltsbasierte Tab-Vorschau** wählst du aus, welche Websites Phi prüft. Standardmäßig sind alle vier aktiviert. Schaltest du eine Website aus, fragt Phi dort keine Vorschaudaten mehr ab. Um die roten Punkte auszublenden, schalte **Aktivitätspunkte auf angehefteten Tabs anzeigen** aus. Für die Vorschaukarten gibt es unter **Einstellungen → Erweitert** den eigenen Schalter **Vorschaukarte anzeigen, wenn du den Mauszeiger über einen Tab bewegst**. Schaltest du ihn aus, bleiben die Aktivitäten in der Seitenleiste sichtbar.
 
 ## Einen Geltungsbereich für angeheftete Tabs wählen {#choose-a-pinned-tab-scope}
 

@@ -16,7 +16,7 @@ Esta es la idea que popularizaron Arc y Dia: la barra lateral contiene cosas viv
 
 - **Crea un marcador** arrastrando una pestaña a la barra lateral, o haz clic derecho en una pestaña y elige **Añadir a marcadores** (aparece como **Añadir a la barra de marcadores** en el modo Cómodo). Usa **Añadir a carpeta** para dejarlo directamente en una carpeta.
 - **Organiza con carpetas.** Los marcadores se anidan en carpetas, y puedes crear una subcarpeta con **Nueva carpeta anidada…**.
-- **Guarda una Vista dividida como un solo marcador.** Desde una Vista dividida, **Añadir vista dividida a marcadores** conserva ambas páginas como una sola entrada que reabre el par junto.
+- **Guarda una Vista dividida como un solo marcador.** Elige **Agregar vista dividida a marcadores** para guardar todas sus páginas en una sola entrada. Abre el marcador para volver a ver los paneles juntos.
 - **Administra un marcador** desde su menú contextual: **Copiar enlace**, **Renombrar…**, **Editar…**, **Abrir en nueva pestaña**, **Abrir como vista dividida** y **Eliminar**.
 
 Los marcadores están limitados al Espacio en el que estás. Cada [Espacio](/es/spaces/) mantiene su propio conjunto, así las páginas guardadas de un Espacio de trabajo no estorban en uno personal.
@@ -27,7 +27,24 @@ Las pestañas fijadas se sitúan en la parte superior de la barra lateral, en un
 
 - **Fija una pestaña** haciendo clic derecho en ella y eligiendo **Fijar**, o arrastrándola a la cuadrícula de fijadas. **Desfijar**, en el mismo menú, la devuelve a la lista de pestañas.
 - **Reordena** las pestañas fijadas arrastrándolas por la cuadrícula.
-- **Fija una vista dividida.** **Fijar vista dividida** conserva la disposición de dos paneles como un único elemento fijado que reabre ambos lados; **Desfijar vista dividida** lo deshace.
+- **Fija una Vista dividida.** Con **Fijar vista dividida**, los paneles quedan juntos como un solo elemento fijado. Elige **No fijar la vista dividida** para devolverla a la lista de pestañas.
+
+## Vista previa de pestañas según el contenido {#content-aware-tab-preview}
+
+Para ver la actividad reciente de un sitio compatible, pasa el cursor sobre su pestaña fijada o sobre su marcador en la barra lateral, incluso si la pestaña está cerrada. Si fijas una vista dividida o la guardas como marcador, la vista previa muestra sus paneles. Phi usa la URL guardada y la cuenta con la que iniciaste sesión en el Perfil actual. Haz clic en un elemento de la tarjeta para abrirlo en esa misma pestaña fijada o en ese marcador.
+
+| Sitio           | Qué muestra la tarjeta                                                                   |
+| --------------- | ---------------------------------------------------------------------------------------- |
+| Gmail           | Los mensajes sin leer de la bandeja de entrada de la cuenta indicada en la URL guardada. |
+| Google Calendar | Los eventos en curso y los próximos en una franja de seis horas del día de hoy.          |
+| Linear          | Las incidencias abiertas que tienes asignadas o que creaste.                             |
+| Notion          | Las páginas visitadas recientemente, agrupadas por espacio de trabajo.                   |
+
+Cuando está disponible, el botón **+** te permite redactar un correo en Gmail, crear un evento en Google Calendar o crear una página en Notion.
+
+Las pestañas fijadas de Gmail muestran un punto rojo si hay correo recibido en la última hora que sigue sin leer. En las pestañas fijadas de Google Calendar, el punto indica que hay eventos que empiezan en la próxima hora. En la barra lateral, los marcadores de Gmail, Google Calendar o Linear pueden mostrar actividad debajo de su título cuando no están seleccionados.
+
+En **Configuración → Avanzado → Vista previa de pestañas según el contenido**, elige qué sitios consulta Phi. Los cuatro están activados de forma predeterminada. Desactiva un sitio para que Phi deje de consultarlo para las vistas previas. Para ocultar los puntos rojos, desactiva **Mostrar puntos de actividad en las pestañas fijadas**. Las tarjetas tienen su propio ajuste en **Configuración → Avanzado**, llamado **Mostrar una tarjeta de vista previa al pasar el cursor sobre una pestaña**. Si lo desactivas, la actividad sigue visible en la barra lateral.
 
 ## Elige el alcance de las pestañas fijadas {#choose-a-pinned-tab-scope}
 

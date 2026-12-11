@@ -16,7 +16,7 @@ This is the idea Arc and Dia popularized: the sidebar holds living things, not a
 
 - **Create a bookmark** by dragging a tab into the sidebar, or right-click a tab and choose **Add to Bookmark** (it reads **Add to Bookmark Bar** in Comfortable Mode). Use **Add to Folder** to drop it straight into a folder.
 - **Organize with folders.** Bookmarks nest into folders, and you can make a sub-folder with **New Nested Folder…**.
-- **Save a Split as one bookmark.** From a Split View, **Add Split to Bookmark** keeps both pages as a single entry that reopens the pair together.
+- **Save a Split as one bookmark.** Choose **Add Split to Bookmark** to save every page in the Split View as one entry. Open the bookmark to bring the panes back together.
 - **Manage a bookmark** from its right-click menu: **Copy Link**, **Rename…**, **Edit…**, **Open in New Tab**, **Open as Split**, and **Delete**.
 
 Bookmarks are scoped to the Space you are in. Each [Space](/spaces/) keeps its own set, so a work Space's saved pages do not clutter a personal one.
@@ -27,7 +27,24 @@ Pinned tabs sit at the top of the sidebar in a grid, for the handful of pages yo
 
 - **Pin a tab** by right-clicking it and choosing **Pin**, or by dragging it into the pinned grid. **Unpin** from the same menu returns it to the tab list.
 - **Reorder** pinned tabs by dragging them around the grid.
-- **Pin a Split.** **Pin Split** keeps a two-pane setup as a single pinned item that reopens both sides; **Unpin Split** undoes it.
+- **Pin a Split.** **Pin Split** keeps the panes together as one pinned item. Choose **Unpin Split** to return it to the tab list.
+
+## Content aware tab preview {#content-aware-tab-preview}
+
+For a supported site, hover over its pinned tab or its bookmark in the sidebar to see recent activity, even when the tab is closed. A pinned or bookmarked Split View shows a preview of its panes. Phi uses the saved URL and the account you're signed in to in the current Profile. Click an item in the card to open it in that pinned tab or bookmark.
+
+| Site            | What the card shows                                           |
+| --------------- | ------------------------------------------------------------- |
+| Gmail           | Unread inbox messages for the account in the saved URL.       |
+| Google Calendar | Ongoing and upcoming events on a six-hour timeline for today. |
+| Linear          | Open issues assigned to you or created by you.                |
+| Notion          | Recently visited pages, grouped by workspace.                 |
+
+When available, the **+** button lets you compose an email in Gmail, create an event in Google Calendar, or start a page in Notion.
+
+Pinned Gmail tabs show a red dot for unread mail received in the past hour. Pinned Google Calendar tabs show one for events starting in the next hour. In the sidebar, an unselected Gmail, Google Calendar, or Linear bookmark can show activity under its title.
+
+Open **Settings → Advanced → Content aware tab preview** to choose which sites Phi checks. All four are on by default. Turn off a site to stop Phi checking it for previews. To hide the red dots, turn off **Show activity dots on pinned tabs**. The hover cards have a separate switch in **Settings → Advanced** called **Show a preview card when hovering over a tab**. Turning it off leaves sidebar activity visible.
 
 ## Choose a pinned tab scope
 

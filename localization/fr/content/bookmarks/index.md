@@ -16,7 +16,7 @@ C'est l'idée qu'Arc et Dia ont popularisée : la barre latérale contient des c
 
 - **Créez un favori** en faisant glisser un onglet dans la barre latérale, ou faites un clic droit sur un onglet et choisissez **Ajouter aux favoris** (l'intitulé devient **Ajouter à la barre de favoris** en mode Confortable). Utilisez **Ajouter à un dossier** pour le déposer directement dans un dossier.
 - **Organisez avec des dossiers.** Les favoris se rangent dans des dossiers, et vous pouvez créer un sous-dossier avec **Nouveau sous-dossier…**.
-- **Enregistrez une Split View comme un seul favori.** Depuis une Split View, **Ajouter le Split aux favoris** conserve les deux pages en une seule entrée qui rouvre la paire ensemble.
+- **Enregistrez une Split View comme un seul favori.** Choisissez **Ajouter le Split aux favoris** pour enregistrer toutes les pages de la Split View dans un seul favori. Ouvrez ce favori pour retrouver tous les volets ensemble.
 - **Gérez un favori** depuis son menu contextuel : **Copier le lien**, **Renommer…**, **Modifier…**, **Ouvrir dans un nouvel onglet**, **Ouvrir en Split View** et **Supprimer**.
 
 Les favoris sont limités à l'Espace dans lequel vous êtes. Chaque [Espace](/fr/spaces/) garde son propre ensemble, pour que les pages enregistrées d'un Espace professionnel n'encombrent pas un Espace personnel.
@@ -27,7 +27,24 @@ Les onglets épinglés occupent le haut de la barre latérale, en grille, pour l
 
 - **Épinglez un onglet** d'un clic droit en choisissant **Épingler**, ou en le faisant glisser dans la grille des épinglés. **Désépingler**, dans le même menu, le renvoie dans la liste des onglets.
 - **Réorganisez** les onglets épinglés en les faisant glisser dans la grille.
-- **Épinglez une Split View.** **Épingler le Split View** conserve la configuration à deux volets comme un seul élément épinglé qui rouvre les deux côtés ; **Désépingler la Split View** l'annule.
+- **Épinglez une Split View.** Choisissez **Épingler le Split View** pour garder tous les volets dans un seul élément épinglé. **Désépingler la Split View** la remet dans la liste des onglets.
+
+## Aperçu des onglets basé sur le contenu {#content-aware-tab-preview}
+
+Pour voir l'activité récente d'un site pris en charge, survolez son onglet épinglé ou son favori dans la barre latérale, même si l'onglet est fermé. Si vous épinglez une Split View ou l'enregistrez comme favori, l'aperçu montre ses volets. Phi utilise l'URL enregistrée et le compte auquel vous êtes connecté dans le Profil actuel. Cliquez sur un élément de la carte pour l'ouvrir dans cet onglet épinglé ou ce favori.
+
+| Site            | Contenu de la carte                                                                       |
+| --------------- | ----------------------------------------------------------------------------------------- |
+| Gmail           | Les messages non lus dans la boîte de réception du compte indiqué dans l'URL enregistrée. |
+| Google Calendar | Les événements en cours et à venir sur une plage de six heures de la journée en cours.    |
+| Linear          | Les tickets ouverts qui vous sont attribués ou que vous avez créés.                       |
+| Notion          | Les pages consultées récemment, regroupées par espace de travail.                         |
+
+Lorsque le bouton **+** est disponible, il permet de rédiger un message dans Gmail, de créer un événement dans Google Calendar ou de commencer une nouvelle page dans Notion.
+
+Un point rouge apparaît sur un onglet Gmail épinglé si vous avez reçu au cours de la dernière heure un message encore non lu. Sur un onglet Google Calendar épinglé, il signale un événement qui commence dans l'heure qui vient. Dans la barre latérale, l'activité peut aussi s'afficher sous le titre d'un favori Gmail, Google Calendar ou Linear lorsque ce favori n'est pas sélectionné.
+
+Ouvrez **Paramètres → Avancés → Aperçu des onglets basé sur le contenu** pour choisir les sites dont Phi vérifie l'activité. Les quatre sites sont activés par défaut. Désactivez un site pour que Phi cesse d'y rechercher du contenu pour les aperçus. Pour masquer les points rouges, désactivez **Afficher les points d'activité sur les onglets épinglés**. Dans **Paramètres → Avancés**, le réglage **Afficher une carte d'aperçu au survol d'un onglet** commande séparément les cartes. Si vous le désactivez, l'activité reste visible dans la barre latérale.
 
 ## Choisir la portée des onglets épinglés {#choose-a-pinned-tab-scope}
 

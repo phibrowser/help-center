@@ -119,7 +119,7 @@ Les favoris sont toujours propres à un Espace, et chaque Espace garde son propr
 :::
 
 ::: details Comment épingler ou désépingler un onglet ?
-Faites un clic droit sur un onglet et choisissez **Épingler**, ou faites-le glisser dans la grille d'onglets épinglés en haut de la barre latérale. **Désépingler** le renvoie dans la liste des onglets. Vous pouvez réordonner les onglets épinglés en les faisant glisser, et utiliser **Épingler la Split View** pour conserver une disposition à deux volets comme un seul élément épinglé.
+Faites un clic droit sur un onglet et choisissez **Épingler**, ou faites-le glisser dans la grille d'onglets épinglés en haut de la barre latérale. **Désépingler** le renvoie dans la liste des onglets. Vous pouvez réordonner les onglets épinglés en les faisant glisser. Pour garder toute une Split View dans un seul élément épinglé, choisissez **Épingler le Split View**.
 :::
 
 ::: details Comment ramener un onglet épinglé ou un favori à sa page d'origine ?
@@ -137,15 +137,15 @@ Oui. Phi reprend la même grande idée de barre latérale vivante, où les pages
 ## Split View et Groupes d'onglets
 
 ::: details Comment articuler onglets, Split View et Groupes d'onglets ?
-Les onglets sont vos pages du moment. La Split View place deux pages côte à côte. Les Groupes d'onglets rassemblent des pages liées par projet ou par sujet.
+Les onglets sont vos pages du moment. La Split View affiche jusqu'à quatre pages dans une même fenêtre. Les Groupes d'onglets rassemblent des pages liées par projet ou par sujet.
 :::
 
 ::: details Qu'est-ce que la Split View ?
-La Split View place deux pages l'une à côté de l'autre dans la même fenêtre Phi. C'est utile pour lire et écrire en même temps, comparer deux pages, ou garder une documentation à côté d'une application web.
+La Split View affiche de deux à quatre pages côte à côte ou les unes au-dessus des autres. Vous pouvez garder votre brouillon, vos sources et une page de référence sous les yeux pendant que vous rédigez.
 :::
 
 ::: details Comment créer une Split View ?
-Faites un clic droit sur un onglet, un favori ou un onglet épinglé et choisissez **Ouvrir en Split View**, ou faites glisser un onglet sur la page en cours. Vous pouvez aussi maintenir **Option (⌥)** et cliquer sur un onglet épinglé, un favori ou un lien d'une page web. Phi l'ouvre à côté de l'onglet actuel en Split View.
+Sélectionnez deux à quatre onglets, faites un clic droit sur la sélection et choisissez **Ouvrir en Split View**. Pour partir d'un lien compatible, maintenez la touche Option (⌥) enfoncée et cliquez sur le lien pour l'ouvrir à côté de la page actuelle. Pour ajouter ou redimensionner des volets, consultez la section [Split View](/fr/layouts/#split-view).
 :::
 
 ::: details Que sont les Groupes d'onglets ?
@@ -157,7 +157,7 @@ Ils sont conçus pour se compléter : vous pouvez utiliser la Split View au sei
 :::
 
 ::: details L'assistant peut-il comprendre une Split View ou un Groupe d'onglets entier ?
-Oui. Quand vous discutez depuis une Split View, Phi peut utiliser le contexte des deux pages ; depuis un Groupe d'onglets, il peut utiliser le contexte du groupe entier. Vous pouvez donc poser des questions couvrant plusieurs pages liées sans expliquer votre organisation.
+Oui. Lorsque vous discutez depuis une Split View, vous pouvez poser des questions sur les pages qu'elle contient. Vous pouvez aussi joindre un Groupe d'onglets entier pour interroger plusieurs pages liées en même temps.
 :::
 
 ::: details Les Groupes d'onglets sont-ils la même chose que les favoris ?

@@ -71,7 +71,7 @@ Phi kan de bladwijzers van de **huidige Space** exporteren naar een HTML-bestand
 - Het bestand gebruikt dezelfde standaard **Netscape-bladwijzerindeling** als hierboven, dus het importeert probleemloos in Chrome, Safari, Firefox, Edge, of terug in Phi via **Uit een bestand**.
 - De export beslaat de Space waarin je je nu bevindt. Omdat bladwijzers [per Space](/nl/bookmarks/) zijn, wissel je van Space en exporteer je opnieuw om de set van een andere Space te bewaren.
 - **Exporteer bladwijzers…** is gedimd wanneer de huidige Space geen bladwijzers heeft, en is niet beschikbaar in Incognito-Spaces (die nooit een bladwijzerstructuur hebben).
-- Een [split](/nl/layouts/)-bladwijzer, die twee pagina's in één item bundelt, wordt weggeschreven als twee gewone items, zodat de standaardindeling hem kan weergeven.
+- Bij het exporteren van een bladwijzer voor een [Split View](/nl/layouts/#split-view) komen de eerste twee pagina's als afzonderlijke items in het HTML-bestand. Heeft de bladwijzer een derde of vierde deelvenster, bewaar die pagina's dan vóór het exporteren als aparte bladwijzers om ze ook in het bestand op te nemen.
 
 ### Heen en terug
 

@@ -34,9 +34,13 @@ Hoe bladwijzers ter plekke als tabblad openen en hoe je pagina's vastzet en orde
 
 ## Split View
 
-Split View zet twee pagina's naast elkaar in hetzelfde venster. Dat is handig om tegelijk te lezen en te schrijven, twee pagina's te vergelijken of documentatie naast een webapp te houden in plaats van heen en weer te springen.
+Split View toont twee tot vier pagina's in één venster, naast elkaar op één rij of onder elkaar in één kolom.
 
-Je maakt er een door met de rechtermuisknop op een tabblad, bladwijzer of vastgezet tabblad te klikken en **Open als split** te kiezen, of door een tabblad op de huidige pagina te slepen. Je kunt ook **Option (⌥)** ingedrukt houden en op een vastgezet tabblad, bladwijzer of link op een webpagina klikken. Phi opent die dan naast het huidige tabblad in Split View.
+- **Begin met open tabbladen.** Houd Command (⌘) ingedrukt en klik op maximaal drie andere tabbladen om ze samen met het actieve tabblad te selecteren. Klik met de rechtermuisknop op de selectie en kies **Open als split** om de pagina's naast elkaar te zetten. Wil je een leeg deelvenster naast één tabblad, klik dan met de rechtermuisknop op het actieve tabblad en kies **Open als split**.
+- **Begin door te slepen.** Sleep een tabblad naar de linker- of rechterrand van de huidige pagina om de pagina's naast elkaar te zetten. Laat het bij de boven- of onderrand los om ze onder elkaar te zetten. Je kunt ook Option (⌥) ingedrukt houden en op een vastgezet tabblad, een bladwijzer of een geschikte weblink klikken om die naast de huidige pagina te openen.
+- **Voeg een derde of vierde deelvenster toe.** Sleep een ander tabblad naar een van de uiteinden van de Split View of laat het los op **Voeg hier toe** tussen twee deelvensters. Laat je het midden in een deelvenster van een niet-vastgezette Split View los, dan vervangt het de pagina in dat deelvenster.
+
+Versleep de scheidingslijn om deelvensters groter of kleiner te maken. Klik met de rechtermuisknop op de Split View in de zijbalk om de indeling te wijzigen. Kies **Zet om naar verticale split** voor pagina's onder elkaar of **Zet om naar horizontale split** voor pagina's naast elkaar.
 
 ## Tabbladgroepen
 
@@ -48,4 +52,4 @@ Een eenvoudige taakverdeling: **Split View is voor vergelijken en multitasken; t
 
 ## De assistent begrijpt je lay-out
 
-Chat je vanuit een Split View, dan kan Phi context van beide pagina's gebruiken. Chat je vanuit een tabbladgroep, dan kan het context van de hele groep gebruiken, zodat je vragen kunt stellen over verwante pagina's zonder je opstelling uit te leggen. (Tip: gebruik **ctrl+tab** om door je recente tabbladen te bladeren en **ctrl+shift+tab** om terug te gaan.)
+Chat je vanuit een Split View, dan kan Phi de pagina's in die weergave als context gebruiken. Chat je vanuit een Tabbladgroep, dan kan Phi de hele groep gebruiken. Zo kun je vragen stellen over verwante pagina's zonder je opstelling uit te leggen. Gebruik **ctrl+tab** om door je recente tabbladen te bladeren en **ctrl+shift+tab** om terug te gaan.

@@ -34,8 +34,8 @@ Change the two Open in Space shortcuts under **Settings → Shortcuts → Kiosk 
 ## Create a Split View
 
 - Hold Option (⌥) and click another tab, a tab inside a group, a Pinned Tab, a bookmark, or an eligible web link. Phi places it beside your current page.
-- Drag a single tab, Pinned Tab, or bookmark to the left or right side of the current page. The side you choose decides where it appears.
-- Drop an item over a pane in an existing unpinned Split View to replace that pane.
+- Drag a tab, Pinned Tab, or bookmark to the left or right edge of the page for side-by-side panes, or to the top or bottom edge for stacked panes.
+- To add a third or fourth pane, drop another tab at either end of the split or on **Add Here** between panes. Drop it in the middle of an unpinned pane to replace that page.
 
 ## Return to a saved URL
 
@@ -58,7 +58,7 @@ Drag a whole Tab Group into the bookmarks area to turn it into a bookmark folder
 - Command (⌘)-click regular tabs and bookmarks to select them one at a time.
 - Shift (⇧)-click to select a range.
 - Available actions can include creating a Tab Group, adding items to a bookmark folder, moving or cloning them to another Space, and closing them.
-- Drag any selected item to move the whole selection. The two sides of a Split View stay together.
+- Drag any selected item to move the whole selection. All panes of a Split View move together.
 - Press Escape to clear the selection.
 
 ## Switch, search, and copy

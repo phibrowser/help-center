@@ -119,7 +119,7 @@ Bladwijzers zijn altijd per Space, en elke Space houdt zijn eigen set bij. Vastg
 :::
 
 ::: details Hoe zet ik een tabblad vast of maak ik het weer los?
-Klik met de rechtermuisknop op een tabblad en kies **Zet vast**, of sleep het naar het raster met vastgezette tabbladen boven in de zijbalk. **Maak los** zet het terug in de tabbladlijst. Je kunt vastgezette tabbladen herordenen door te slepen, en met **Zet split vast** bewaar je een opstelling met twee panelen als één vastgezet item.
+Klik met de rechtermuisknop op een tabblad en kies **Zet vast**, of sleep het naar het raster met vastgezette tabbladen boven in de zijbalk. **Maak los** zet het terug in de tabbladlijst. Je kunt vastgezette tabbladen in een andere volgorde slepen. Met **Zet split vast** bewaar je een hele Split View als één vastgezet item.
 :::
 
 ::: details Hoe breng ik een vastgezet tabblad of een bladwijzer terug naar de oorspronkelijke pagina?
@@ -137,15 +137,15 @@ Ja. Phi gebruikt hetzelfde brede idee van een levende zijbalk, waarin bewaarde p
 ## Split View en Tabbladgroepen
 
 ::: details Hoe verhouden tabbladen, Split View en Tabbladgroepen zich tot elkaar?
-Tabbladen zijn je huidige pagina's. Split View zet twee pagina's naast elkaar. Tabbladgroepen bundelen verwante pagina's per project of onderwerp.
+Tabbladen zijn je huidige pagina's. Split View toont maximaal vier pagina's in één venster. Tabbladgroepen bundelen verwante pagina's per project of onderwerp.
 :::
 
 ::: details Wat is Split View?
-Met Split View plaats je twee pagina's naast elkaar in hetzelfde Phi-venster. Dat is handig om tegelijk te lezen en te schrijven, twee pagina's te vergelijken of documentatie naast een webapp te houden.
+Split View toont twee tot vier pagina's naast of onder elkaar. Zo kun je tijdens het schrijven je concepttekst, bronmateriaal en een naslagwerk tegelijk in beeld houden.
 :::
 
 ::: details Hoe maak ik een Split View?
-Klik met de rechtermuisknop op een tabblad, bladwijzer of vastgezet tabblad en kies **Open als split**, of sleep een tabblad op de huidige pagina. Je kunt ook **Option (⌥)** ingedrukt houden en op een vastgezet tabblad, een bladwijzer of een link op een webpagina klikken. Phi opent die dan naast het huidige tabblad in Split View.
+Selecteer twee tot vier tabbladen, klik met de rechtermuisknop op de selectie en kies **Open als split**. Je kunt ook beginnen met een geschikte link. Houd Option (⌥) ingedrukt en klik op de link om deze naast de huidige pagina te openen. Onder [Split View](/nl/layouts/#split-view) lees je hoe je deelvensters toevoegt of groter en kleiner maakt.
 :::
 
 ::: details Wat zijn Tabbladgroepen?
@@ -157,7 +157,7 @@ Ze zijn ontworpen om samen te werken: je kunt Split View binnen een groep gebrui
 :::
 
 ::: details Begrijpt de assistent een Split View of een hele Tabbladgroep?
-Ja. Chat je vanuit een Split View, dan kan Phi context van beide pagina's gebruiken; vanuit een Tabbladgroep kan hij context van de hele groep gebruiken. Zo kun je vragen stellen over verwante pagina's heen zonder je opstelling uit te leggen.
+Ja. Als je vanuit een Split View chat, kun je vragen stellen over de pagina's die erin staan. Je kunt ook een hele Tabbladgroep aan de chat toevoegen om een vraag te stellen over meerdere verwante pagina's tegelijk.
 :::
 
 ::: details Zijn Tabbladgroepen hetzelfde als bladwijzers?

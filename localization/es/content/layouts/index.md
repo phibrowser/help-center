@@ -34,9 +34,13 @@ Para saber cómo los marcadores se abren donde están como pestañas, y cómo fi
 
 ## Vista dividida
 
-La Vista dividida coloca dos páginas una junto a otra en la misma ventana, útil para leer y escribir a la vez, comparar dos páginas o tener la documentación al lado de una aplicación web en lugar de saltar de una a otra.
+La Vista dividida muestra de dos a cuatro páginas en una ventana, una al lado de otra en una sola fila o una encima de otra en una sola columna.
 
-Para crear una, haz clic con el botón derecho en una pestaña, un marcador o una pestaña fijada y elige **Abrir en vista dividida**, o arrastra una pestaña sobre la página actual. También puedes mantener pulsada la tecla **Opción (⌥)** y hacer clic en una pestaña fijada, un marcador o un enlace de una página web. Phi lo abre junto a la pestaña actual en Vista dividida.
+- **Empieza con las pestañas abiertas.** Con una pestaña activa, mantén presionada la tecla Comando (⌘) y haz clic en hasta tres pestañas más. Haz clic derecho en la selección y elige **Abrir en vista dividida** para colocar las páginas una al lado de otra. Para agregar un panel vacío junto a una sola pestaña, haz clic derecho en la pestaña activa y elige **Abrir en vista dividida**.
+- **Arrastra una pestaña.** Arrástrala al borde izquierdo o derecho de la página actual para colocar las páginas una al lado de otra. Suéltala en el borde superior o inferior para apilarlas. También puedes mantener presionada la tecla Opción (⌥) y hacer clic en una pestaña fijada, un marcador o un enlace web compatible para abrirlo junto a la página actual.
+- **Agrega un tercer o cuarto panel.** Arrastra otra pestaña a cualquiera de los extremos de la Vista dividida o suéltala sobre **Agregar aquí**, entre dos paneles. Si la sueltas en el centro de un panel de una Vista dividida sin fijar, reemplaza la página de ese panel.
+
+Arrastra un separador para cambiar el tamaño de los paneles. Para cambiar la disposición, haz clic derecho en la Vista dividida en la barra lateral. Elige **Convertir en división vertical** para apilar las páginas o **Convertir en división horizontal** para colocarlas una al lado de otra.
 
 ## Grupos de pestañas
 
@@ -48,4 +52,4 @@ Un reparto sencillo de funciones: **la Vista dividida es para comparar y hacer v
 
 ## El asistente entiende tu diseño
 
-Cuando chateas desde una Vista dividida, Phi puede usar contexto de ambas páginas. Cuando chateas desde un Grupo de pestañas, puede usar contexto de todo el grupo, así que puedes preguntar sobre varias páginas relacionadas sin explicar cómo lo tienes organizado. (Consejo: usa **ctrl+tab** para recorrer tus pestañas recientes y **ctrl+shift+tab** para volver atrás.)
+Cuando chateas desde una Vista dividida, Phi puede usar sus páginas como contexto. Cuando chateas desde un Grupo de pestañas, puede usar el contexto de todo el grupo, así que puedes preguntar sobre varias páginas relacionadas sin explicar cómo lo tienes organizado. Usa **ctrl+tab** para recorrer tus pestañas recientes y **ctrl+shift+tab** para volver atrás.

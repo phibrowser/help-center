@@ -71,7 +71,7 @@ Phi kann die Lesezeichen des **aktuellen Space** in eine HTML-Datei exportieren.
 - Die Datei ist dasselbe oben beschriebene **Netscape-Lesezeichen**-Standardformat und lässt sich damit sauber in Chrome, Safari, Firefox oder Edge importieren, oder über **Aus einer Datei** zurück in Phi.
 - Der Export umfasst den Space, in dem du dich gerade befindest. Weil Lesezeichen [pro Space](/de/bookmarks/) gelten, wechsle den Space und exportiere erneut, um den Bestand eines anderen Space zu sichern.
 - **Lesezeichen exportieren…** ist ausgegraut, wenn der aktuelle Space keine Lesezeichen hat, und in Inkognito-Spaces (die nie einen Lesezeichenbaum führen) nicht verfügbar.
-- Ein [Split](/de/layouts/)-Lesezeichen, das zwei Seiten in einem Eintrag koppelt, wird als zwei gewöhnliche Einträge geschrieben, damit das Standardformat es abbilden kann.
+- Beim Export eines Lesezeichens für eine [Split View](/de/layouts/#split-view) werden die ersten beiden Seiten als separate Einträge gespeichert. Hat die Split View einen dritten oder vierten Bereich, speichere die Seiten dieser Bereiche vor dem Export als einzelne Lesezeichen, damit sie ebenfalls in der HTML-Datei enthalten sind.
 
 ### Hin und zurück
 

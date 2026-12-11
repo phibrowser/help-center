@@ -34,8 +34,8 @@ Wijzig de twee toetscombinaties voor openen in een Space onder **Instellingen �
 ## Een Split View maken
 
 - Houd Option (⌥) ingedrukt en klik op een ander tabblad, een tabblad in een groep, een vastgezet tabblad, een bladwijzer of een geschikte weblink. Phi plaatst die naast je huidige pagina.
-- Sleep één tabblad, vastgezet tabblad of bladwijzer naar de linker- of rechterkant van de huidige pagina. De kant die je kiest, bepaalt waar het verschijnt.
-- Laat een onderdeel boven een deelvenster van een bestaande, niet vastgezette Split View los om dat deelvenster te vervangen.
+- Sleep een tabblad, vastgezet tabblad of bladwijzer naar de linker- of rechterrand van de pagina voor deelvensters naast elkaar, of naar de boven- of onderrand voor deelvensters onder elkaar.
+- Wil je een derde of vierde deelvenster toevoegen, laat dan een ander tabblad los aan een van de uiteinden van de Split View of op **Voeg hier toe** tussen twee deelvensters. Laat het midden in een deelvenster van een niet-vastgezette Split View los om de pagina in dat deelvenster te vervangen.
 
 ## Terug naar een bewaarde URL
 
@@ -58,7 +58,7 @@ Sleep een hele tabbladgroep naar het bladwijzergedeelte om er een bladwijzermap 
 - Command (⌘)-klik op gewone tabbladen en bladwijzers om ze één voor één te selecteren.
 - Shift (⇧)-klik om een reeks te selecteren.
 - Beschikbare acties zijn onder meer een tabbladgroep maken, onderdelen aan een bladwijzermap toevoegen, ze naar een andere Space verplaatsen of klonen, en ze sluiten.
-- Sleep een geselecteerd onderdeel om de hele selectie te verplaatsen. De twee helften van een Split View blijven bij elkaar.
+- Sleep een geselecteerd onderdeel om de hele selectie te verplaatsen. Alle deelvensters van een Split View verplaatsen mee.
 - Druk op Escape om de selectie op te heffen.
 
 ## Wisselen, zoeken en kopiëren
