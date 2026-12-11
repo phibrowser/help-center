@@ -31,7 +31,7 @@ Les onglets épinglés occupent le haut de la barre latérale, en grille, pour l
 
 ## Aperçu des onglets basé sur le contenu {#content-aware-tab-preview}
 
-Survolez l'onglet épinglé ou le favori d'un site pris en charge pour voir son activité récente, même si l'onglet est fermé. Phi utilise l'URL enregistrée et le compte auquel vous êtes connecté dans le Profil actuel. Cliquez sur un élément de la carte pour l'ouvrir dans cet onglet épinglé ou ce favori.
+Pour voir l'activité récente d'un site pris en charge, survolez son onglet épinglé ou son favori dans la barre latérale, même si l'onglet est fermé. Si vous épinglez une Split View ou l'enregistrez comme favori, l'aperçu montre ses volets. Phi utilise l'URL enregistrée et le compte auquel vous êtes connecté dans le Profil actuel. Cliquez sur un élément de la carte pour l'ouvrir dans cet onglet épinglé ou ce favori.
 
 | Site            | Contenu de la carte                                                                       |
 | --------------- | ----------------------------------------------------------------------------------------- |

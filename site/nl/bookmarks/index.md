@@ -31,7 +31,7 @@ Vastgezette tabbladen staan boven in de zijbalk in een raster, voor het handjevo
 
 ## Tabbladvoorbeeld op basis van inhoud {#content-aware-tab-preview}
 
-Houd de aanwijzer op een vastgezet tabblad of een bladwijzer van een ondersteunde site om recente activiteit te bekijken, ook als het tabblad gesloten is. Phi gebruikt de bewaarde URL en het account waarmee je in het huidige Profiel bent ingelogd. Klik op een item in de kaart om het in dat vastgezette tabblad of die bladwijzer te openen.
+Houd de aanwijzer op het vastgezette tabblad van een ondersteunde site of op de bladwijzer van die site in de zijbalk. Zo zie je de recente activiteit, ook als het tabblad gesloten is. Bij een Split View die je hebt vastgezet of als bladwijzer hebt bewaard, zie je een voorbeeld van de deelvensters. Phi gebruikt de bewaarde URL en het account waarmee je in het huidige Profiel bent ingelogd. Klik op een item in de kaart om het in dat vastgezette tabblad of die bladwijzer te openen.
 
 | Site            | Wat je op de kaart ziet                                                        |
 | --------------- | ------------------------------------------------------------------------------ |

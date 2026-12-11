@@ -31,7 +31,7 @@ Angeheftete Tabs sitzen oben in der Seitenleiste in einem Raster, für die Handv
 
 ## Inhaltsbasierte Tab-Vorschau {#content-aware-tab-preview}
 
-Bewege den Mauszeiger über einen angehefteten Tab oder ein Lesezeichen einer unterstützten Website, um die letzten Aktivitäten zu sehen. Das geht auch bei geschlossenem Tab. Phi verwendet dafür die gespeicherte URL und das Konto, mit dem du im aktuellen Profil angemeldet bist. Klicke auf einen Eintrag in der Vorschaukarte, um ihn direkt im angehefteten Tab oder im Lesezeichen zu öffnen.
+Bewege den Mauszeiger bei einer unterstützten Website über ihren angehefteten Tab oder über ihr Lesezeichen in der Seitenleiste. So siehst du die letzten Aktivitäten auch bei geschlossenem Tab. Bei einer angehefteten oder als Lesezeichen gespeicherten Split View zeigt die Vorschau die einzelnen Bereiche. Phi verwendet dafür die gespeicherte URL und das Konto, mit dem du im aktuellen Profil angemeldet bist. Klicke auf einen Eintrag in der Vorschaukarte, um ihn direkt im angehefteten Tab oder im Lesezeichen zu öffnen.
 
 | Website         | Was die Karte zeigt                                                                                 |
 | --------------- | --------------------------------------------------------------------------------------------------- |

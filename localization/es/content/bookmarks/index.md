@@ -31,7 +31,7 @@ Las pestañas fijadas se sitúan en la parte superior de la barra lateral, en un
 
 ## Vista previa de pestañas según el contenido {#content-aware-tab-preview}
 
-Pasa el cursor sobre una pestaña fijada o un marcador de un sitio compatible para ver la actividad reciente, incluso si la pestaña está cerrada. Phi usa la URL guardada y la cuenta con la que iniciaste sesión en el Perfil actual. Haz clic en un elemento de la tarjeta para abrirlo en esa misma pestaña fijada o en ese marcador.
+Para ver la actividad reciente de un sitio compatible, pasa el cursor sobre su pestaña fijada o sobre su marcador en la barra lateral, incluso si la pestaña está cerrada. Si fijas una vista dividida o la guardas como marcador, la vista previa muestra sus paneles. Phi usa la URL guardada y la cuenta con la que iniciaste sesión en el Perfil actual. Haz clic en un elemento de la tarjeta para abrirlo en esa misma pestaña fijada o en ese marcador.
 
 | Sitio           | Qué muestra la tarjeta                                                                   |
 | --------------- | ---------------------------------------------------------------------------------------- |
