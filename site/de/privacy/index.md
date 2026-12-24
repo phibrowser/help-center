@@ -1,5 +1,5 @@
 ---
-description: "Erfahre, wo Phi Browser deine Daten speichert, was es nicht erhebt, wie Erinnerungen und die Cloud-KI-Verarbeitung funktionieren, was anonyme Nutzungsstatistiken enthalten und wie du KI-Daten kontrollierst oder löschst."
+description: "Erfahre, wo Phi Browser deine Daten speichert, was es nicht erhebt, wie Erinnerungen und die Cloud-KI-Verarbeitung funktionieren, was Nutzungsstatistiken enthalten und wie du KI-Daten kontrollierst oder löschst."
 ---
 
 # Datenschutz & deine Daten
@@ -27,10 +27,10 @@ Eine Feinheit, die man kennen sollte: Zur Verarbeitung von Aufgaben können gro�
 Local-first heißt nicht stumm, und du sollst das hier lesen können, statt es in einem Netzwerkprotokoll zu entdecken.
 
 - **Eine kleine anonyme Zählung, immer aktiv.** Phi zählt, wie viele Installationen es als Standardbrowser festgelegt haben, Spaces verwenden, Profile verwenden, und dass ein Absturz passiert ist. Nur Zählwerte, ohne etwas daran, das auf dich zurückweist.
-- **Detaillierte Statistiken und Absturzberichte, nur wenn du sie einschaltest.** Die Einstellung heißt **Hilf mit, Phis Funktionen und Leistung zu verbessern** in den Einstellungen. Schaltest du sie ein, sendet Phi detaillierte Nutzungsstatistiken und Absturzberichte, die deine Kontokennung tragen. Schaltest du sie aus, wird beides nicht gesendet; nur die anonymen Zählungen oben laufen weiter.
+- **Detaillierte Statistiken und Absturzberichte, solange der Schalter eingeschaltet ist.** Die Einstellung heißt **Hilf mit, die Funktionen und die Leistung von Phi zu verbessern** in den Einstellungen. Solange sie eingeschaltet ist, sendet Phi detaillierte Nutzungsstatistiken und Absturzberichte, die deine Kontokennung tragen, während du angemeldet bist. Schaltest du sie aus, wird beides nicht gesendet; nur die anonymen Zählungen oben laufen weiter.
 - **Deine synchronisierten Daten, nur wenn du die Synchronisierung einrichtest.** Spaces, Lesezeichen, angeheftete Tabs, URL-Regeln, unterstützte Einstellungen und der Browserverlauf jedes Profils werden auf unseren Synchronisierungsdienst hochgeladen, damit deine anderen Macs sie abrufen können. Zuvor werden sie auf deinem Mac verschlüsselt, mit Schlüsseln, die nur deine Macs besitzen, sodass der Dienst Kopien speichert, die er nicht lesen kann. Wählst du beim Einrichten eines Mac **Daten deines Accounts verwenden**, löscht Phi zuerst die eigenen Phi-Daten dieses Mac und ersetzt sie durch die deines Kontos. Siehe [Synchronisierung](/de/sync/).
 
-Absturzberichte gehen an Sentry und werden 90 Tage aufbewahrt. Ein Absturzbericht kann einen Speicherauszug des abgestürzten Prozesses enthalten, und darin können beiläufig Fragmente von Seiteninhalten oder von dir getipptem Text stecken. Das ist einer der Gründe, warum der Schalter aus ist, bis du ihn einschaltest.
+Absturzberichte gehen an Sentry und werden 90 Tage aufbewahrt. Ein Absturzbericht kann einen Speicherauszug des abgestürzten Prozesses enthalten, und darin können beiläufig Fragmente von Seiteninhalten oder von dir getipptem Text stecken. Wenn du das nicht senden möchtest, schalte den Schalter aus.
 
 Es gibt keine Einstellung, die die anonyme Grundzählung abschaltet. Wenn du einen Browser willst, der gar nichts sendet, baue den Open-Source-Client selbst aus dem Quellcode.
 
@@ -40,11 +40,11 @@ Du kannst außerdem eingrenzen, was deinen Mac überhaupt verlässt. Mit [Privat
 
 ## Nutzungsstatistiken {#usage-statistics}
 
-Phi hat einen Telemetrie-Schalter: **Hilf mit, Phis Funktionen und Leistung zu verbessern**. Er ist standardmäßig eingeschaltet, und solange er eingeschaltet bleibt, sendet Phi anonyme Nutzungsstatistiken an Phinomenon.
+Phi hat einen Telemetrie-Schalter: **Hilf mit, die Funktionen und die Leistung von Phi zu verbessern**. In den meisten Regionen ist das zugehörige Kontrollkästchen beim Einrichten von Phi bereits aktiviert. Liegt deine Region in Europa oder kann Phi deine Region nicht erkennen, ist es zunächst nicht aktiviert. Solange der Schalter eingeschaltet ist, sendet Phi detaillierte Nutzungsstatistiken und Absturzberichte an Phinomenon. Die oben beschriebenen kleinen anonymen Zählungen laufen in jedem Fall weiter.
 
 Die Statistiken betreffen den Browser selbst: welche Funktionen genutzt werden und wie die App läuft. Sie enthalten nie die von dir besuchten Seiten, deren Inhalte, deine Erinnerungen oder deine KI-Konversationen.
 
-Jeder Bericht trägt eine zufällige Kennung, die für deine Installation erzeugt wurde. Sie hat nichts mit deinem Phi-Konto zu tun und gehört zum Browser als Ganzem, nicht zu einem Space oder Profil. Beim Ausschalten des Schalters wird die Kennung gelöscht; beim späteren Wiedereinschalten entsteht eine neue, sodass sich deine alten und etwaige neue Berichte nicht verknüpfen lassen.
+Die anonymen Zählungen tragen keinerlei Kennung. Bei detaillierten Statistiken und Absturzberichten ist das anders: Während du angemeldet bist, tragen sie deine Kontokennung und lassen sich deshalb deinem Konto zuordnen. Schaltest du den Schalter aus, endet beides; nur die anonymen Zählungen laufen weiter.
 
 Um die Einstellung zu ändern, öffne `phi://settings` und sieh im Abschnitt **Phi und ich** nach, direkt unter deiner Kontozeile. Legst du den Schalter um, erscheint daneben die Taste **Neu starten**, und die neue Wahl greift, sobald Phi neu gestartet ist.
 

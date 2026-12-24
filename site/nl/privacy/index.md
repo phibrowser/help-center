@@ -1,5 +1,5 @@
 ---
-description: "Lees waar Phi Browser je gegevens bewaart, wat het niet verzamelt, hoe Geheugen en AI-verwerking in de cloud werken, wat anonieme gebruiksstatistieken bevatten, en hoe je AI-gegevens beheert of verwijdert."
+description: "Lees waar Phi Browser je gegevens bewaart, wat het niet verzamelt, hoe Geheugen en AI-verwerking in de cloud werken, wat gebruiksstatistieken bevatten, en hoe je AI-gegevens beheert of verwijdert."
 ---
 
 # Privacy en je gegevens
@@ -27,10 +27,10 @@ Een nuance die het weten waard is: voor het verwerken van taken kunnen grote taa
 Local-first betekent niet geruisloos, en dit hoor je hier te lezen in plaats van het in een netwerklog te ontdekken.
 
 - **Een kleine anonieme telling, altijd aan.** Phi telt hoeveel installaties het als standaardbrowser instellen, Spaces gebruiken, Profielen gebruiken, en dat er een crash is opgetreden. Alleen aantallen, zonder iets eraan dat naar jou terugwijst.
-- **Gedetailleerde statistieken en crashrapporten, alleen als je ze inschakelt.** De instelling is **Help de functies en prestaties van Phi te verbeteren** in Instellingen. Zet je die aan, dan verstuurt Phi gedetailleerde gebruiksstatistieken en crashrapporten, voorzien van je account-ID. Zet je die uit, dan wordt geen van beide verstuurd; alleen de anonieme tellingen hierboven gaan door.
+- **Gedetailleerde statistieken en crashrapporten, zolang de schakelaar aanstaat.** De instelling is **Help de functies en prestaties van Phi te verbeteren** in Instellingen. Zolang die aanstaat, verstuurt Phi gedetailleerde gebruiksstatistieken en crashrapporten, voorzien van je account-ID wanneer je bent ingelogd. Zet je die uit, dan wordt geen van beide verstuurd; alleen de anonieme tellingen hierboven gaan door.
 - **Je gesynchroniseerde gegevens, alleen als je Synchronisatie instelt.** Spaces, bladwijzers, vastgezette tabbladen, URL-regels, ondersteunde instellingen en de browsegeschiedenis van elk Profiel worden geüpload naar onze synchronisatiedienst, zodat je andere Macs ze kunnen ophalen. Ze worden eerst op je Mac versleuteld, met sleutels die alleen jouw Macs hebben, zodat de dienst kopieën bewaart die hij niet kan lezen. Kies je **Gebruik de gegevens van je account** bij het instellen van een Mac, dan verwijdert Phi eerst de eigen Phi-gegevens van die Mac en vervangt het ze door die van je account. Zie [Synchronisatie](/nl/sync/).
 
-Crashrapporten gaan naar Sentry en worden 90 dagen bewaard. Een crashrapport kan een momentopname van het geheugen van het vastgelopen proces bevatten, waarin per ongeluk fragmenten van pagina-inhoud of door jou getypte tekst kunnen zitten. Dat is een van de redenen dat de schakelaar uitstaat totdat jij hem aanzet.
+Crashrapporten gaan naar Sentry en worden 90 dagen bewaard. Een crashrapport kan een momentopname van het geheugen van het vastgelopen proces bevatten, waarin per ongeluk fragmenten van pagina-inhoud of door jou getypte tekst kunnen zitten. Wil je dat liever niet versturen, zet de schakelaar dan uit.
 
 Er is geen instelling die de anonieme basistelling uitschakelt. Wil je een browser die helemaal niets verstuurt, bouw dan de opensourceclient zelf vanaf de broncode.
 
@@ -40,11 +40,11 @@ Je kunt ook verder beperken wat je Mac überhaupt verlaat. Met [Privé-AI](/nl/p
 
 ## Gebruiksstatistieken {#usage-statistics}
 
-Phi heeft wel één telemetrieschakelaar: **Help de functies en prestaties van Phi te verbeteren**. Die staat standaard aan, en zolang hij aanstaat verstuurt Phi anonieme gebruiksstatistieken naar Phinomenon.
+Phi heeft wel één telemetrieschakelaar: **Help de functies en prestaties van Phi te verbeteren**. In de meeste regio's is het bijbehorende selectievakje al aangevinkt wanneer je Phi instelt. Ligt je regio in Europa, of kan Phi je regio niet bepalen, dan is het eerst niet aangevinkt. Zolang de schakelaar aanstaat, verstuurt Phi gedetailleerde gebruiksstatistieken en crashrapporten naar Phinomenon. De kleine anonieme tellingen hierboven gaan in beide gevallen door.
 
 De statistieken gaan over de browser zelf: welke functies worden gebruikt en hoe de app presteert. Ze bevatten nooit de pagina's die je bezoekt, hun inhoud, je Geheugen of je AI-gesprekken.
 
-Elk rapport draagt een willekeurig ID dat voor jouw installatie is aangemaakt. Het heeft niets te maken met je Phi-account en hoort bij de browser als geheel, niet bij een Space of Profiel. Zet je de schakelaar uit, dan wordt het ID verwijderd; zet je hem later weer aan, dan wordt een nieuw ID aangemaakt, zodat je oude rapporten en eventuele nieuwe niet aan elkaar te koppelen zijn.
+De anonieme tellingen dragen geen enkel ID. Gedetailleerde statistieken en crashrapporten zijn anders: zolang je bent ingelogd dragen ze je account-ID, zodat ze aan je account te koppelen zijn. Zet je de schakelaar uit, dan stoppen beide; alleen de anonieme tellingen gaan door.
 
 Om de instelling te wijzigen open je `phi://settings` en kijk je in het gedeelte **Jij en Phi**, net onder je accountregel. Wanneer je de schakelaar omzet, verschijnt ernaast een knop **Herstart**, en de nieuwe keuze gaat in zodra Phi opnieuw is gestart.
 

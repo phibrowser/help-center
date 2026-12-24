@@ -1,5 +1,5 @@
 ---
-description: "Découvrez où Phi Browser stocke vos données, ce qu'il ne collecte pas, comment fonctionnent la Mémoire et le traitement IA dans le cloud, ce que contiennent les statistiques d'utilisation anonymes, et comment contrôler ou supprimer les données IA."
+description: "Découvrez où Phi Browser stocke vos données, ce qu'il ne collecte pas, comment fonctionnent la Mémoire et le traitement IA dans le cloud, ce que contiennent les statistiques d'utilisation, et comment contrôler ou supprimer les données IA."
 ---
 
 # Confidentialité et vos données
@@ -27,10 +27,10 @@ Une nuance à connaître : de grands modèles de langage de fournisseurs comme 
 « Local-first » ne veut pas dire silencieux, et mieux vaut le lire ici que le découvrir dans un journal réseau.
 
 - **Un petit comptage anonyme, toujours actif.** Phi compte combien d'installations le définissent comme navigateur par défaut, utilisent les Espaces, utilisent les Profils, et le fait qu'un plantage s'est produit. Des comptages seulement, sans rien d'attaché qui remonte jusqu'à vous.
-- **Des statistiques détaillées et des rapports de plantage, seulement si vous les activez.** Le réglage est **Contribuer à améliorer les fonctionnalités et les performances de Phi** dans les Paramètres. Activez-le et Phi envoie des statistiques d'utilisation détaillées et des rapports de plantage, portant votre identifiant de compte. Désactivez-le et ni les uns ni les autres ne sont envoyés ; seuls les comptages anonymes ci-dessus continuent.
+- **Des statistiques détaillées et des rapports de plantage, tant que l'interrupteur est activé.** Le réglage est **Contribuer à améliorer les fonctionnalités et les performances de Phi** dans les Paramètres. Tant qu'il est activé, Phi envoie des statistiques d'utilisation détaillées et des rapports de plantage, qui portent votre identifiant de compte lorsque vous êtes connecté. Désactivez-le et ni les uns ni les autres ne sont envoyés ; seuls les comptages anonymes ci-dessus continuent.
 - **Vos données synchronisées, seulement si vous configurez la synchronisation.** Les Espaces, les favoris, les onglets épinglés, les Règles d'URL, les réglages pris en charge et l'historique de navigation de chaque Profil sont envoyés à notre service de synchronisation pour que vos autres Mac puissent les récupérer. Ils sont d'abord chiffrés sur votre Mac, avec des clés que seuls vos Mac détiennent ; le service stocke donc des copies qu'il ne peut pas lire. Si vous choisissez **Utiliser les données de votre compte** lors de la configuration d'un Mac, Phi supprime d'abord les données Phi propres à ce Mac et les remplace par celles de votre compte. Voir [Synchronisation](/fr/sync/).
 
-Les rapports de plantage vont à Sentry et sont conservés 90 jours. Un rapport de plantage peut inclure un instantané mémoire du processus qui a échoué, lequel peut contenir incidemment des fragments de contenu de page ou de texte que vous aviez saisi. C'est l'une des raisons pour lesquelles l'interrupteur reste désactivé tant que vous ne l'activez pas.
+Les rapports de plantage vont à Sentry et sont conservés 90 jours. Un rapport de plantage peut inclure un instantané mémoire du processus qui a échoué, lequel peut contenir incidemment des fragments de contenu de page ou de texte que vous aviez saisi. Si vous préférez ne pas envoyer ces informations, désactivez l'interrupteur.
 
 Aucun réglage ne désactive ce socle anonyme. Si vous voulez un navigateur qui n'envoie rien du tout, compilez le client open source depuis les sources.
 
@@ -40,11 +40,11 @@ Vous pouvez aussi réduire ce qui quitte votre Mac. Avec l'[IA privée](/fr/priv
 
 ## Statistiques d'utilisation {#usage-statistics}
 
-Phi possède bien un interrupteur de télémétrie : **Contribuer à améliorer les fonctionnalités et les performances de Phi**. Il est activé par défaut, et tant qu'il le reste, Phi envoie des statistiques d'utilisation anonymes à Phinomenon.
+Phi possède bien un interrupteur de télémétrie : **Contribuer à améliorer les fonctionnalités et les performances de Phi**. Dans la plupart des régions, la case correspondante est déjà cochée lors de la configuration de Phi. Elle est décochée au départ si votre région se trouve en Europe, ou si Phi ne peut pas déterminer votre région. Tant que l'interrupteur est activé, Phi envoie des statistiques d'utilisation détaillées et des rapports de plantage à Phinomenon. Les petits comptages anonymes décrits plus haut continuent dans tous les cas.
 
 Ces statistiques portent sur le navigateur lui-même : quelles fonctionnalités sont utilisées et comment l'app se comporte. Elles n'incluent jamais les pages que vous visitez, leur contenu, votre Mémoire ou vos conversations avec l'IA.
 
-Chaque rapport porte un identifiant aléatoire créé pour votre installation. Il n'a rien à voir avec votre compte Phi, et il appartient au navigateur dans son ensemble, pas à un Espace ou à un Profil. Désactiver l'interrupteur supprime l'identifiant ; le réactiver plus tard en crée un nouveau, de sorte que vos anciens rapports et les nouveaux ne peuvent pas être reliés.
+Les comptages anonymes ne portent aucun identifiant. Les statistiques détaillées et les rapports de plantage sont différents : lorsque vous êtes connecté, ils portent votre identifiant de compte et peuvent donc être rattachés à votre compte. Désactiver l'interrupteur arrête les deux ; seuls les comptages anonymes continuent.
 
 Pour modifier ce réglage, ouvrez `phi://settings` et regardez dans la section **Vous et Phi**, juste sous la ligne de votre compte. Quand vous basculez l'interrupteur, un bouton **Relancer** apparaît à côté, et le nouveau choix prend effet une fois Phi relancé.
 

@@ -333,7 +333,7 @@ Phi Browser ist um eine Local-first-Architektur herum gebaut: Was sich Phi merkt
 ::: details Was sammelt Phi definitiv nicht?
 Phi sammelt niemals deine Erinnerungsdaten, deine KI-Interaktionen oder deinen Browsing-Kontext, und es verwendet sie nicht für Training.
 
-Phi sendet allerdings eine kleine, immer aktive anonyme Zählung (wie viele Installationen Phi als Standard festlegen, Spaces nutzen, Profile nutzen, und dass ein Absturz passiert ist) sowie, nur wenn du es einschaltest, ausführliche Nutzungsstatistiken und Absturzberichte. Siehe [was Phi sendet](/de/privacy/#what-phi-does-send).
+Phi sendet allerdings eine kleine, immer aktive anonyme Zählung (wie viele Installationen Phi als Standard festlegen, Spaces nutzen, Profile nutzen, und dass ein Absturz passiert ist) sowie, solange der Schalter **Hilf mit, die Funktionen und die Leistung von Phi zu verbessern** eingeschaltet ist, ausführliche Nutzungsstatistiken und Absturzberichte. Siehe [was Phi sendet](/de/privacy/#what-phi-does-send).
 :::
 
 ::: details Werden meine Erinnerungen lokal gespeichert?
@@ -345,11 +345,11 @@ Nein. Phi verwendet deine aus dem Surfen abgeleiteten Erinnerungen und KI-Intera
 :::
 
 ::: details Sammelt Phi Nutzungsstatistiken?
-Ja. Phi sendet anonyme Nutzungsstatistiken an Phinomenon, aber nur solange der Schalter **Hilf mit, die Funktionen und die Leistung von Phi zu verbessern** eingeschaltet ist, und der Schalter ist ab Werk aktiviert. Die Statistiken betreffen den Browser selbst: welche Funktionen genutzt werden und wie die App läuft. Sie enthalten nie die Seiten, die du besuchst, deine Erinnerungen oder deine KI-Unterhaltungen. Die Berichte tragen eine zufällige Installationskennung, die nichts mit deinem Phi-Konto zu tun hat. Siehe [Datenschutz & deine Daten](/de/privacy/#usage-statistics).
+Ja. Solange der Schalter **Hilf mit, die Funktionen und die Leistung von Phi zu verbessern** eingeschaltet ist, sendet Phi ausführliche Nutzungsstatistiken und Absturzberichte an Phinomenon. In den meisten Regionen ist er eingeschaltet, sofern du das Häkchen beim Einrichten nicht entfernst; in Europa ist er zunächst ausgeschaltet. Die Statistiken betreffen den Browser selbst: welche Funktionen genutzt werden und wie die App läuft. Sie enthalten nie die Seiten, die du besuchst, deine Erinnerungen oder deine KI-Unterhaltungen. Während du angemeldet bist, tragen Statistiken und Absturzberichte deine Kontokennung. Eine kleine anonyme Zählung läuft weiter, egal ob der Schalter ein- oder ausgeschaltet ist. Siehe [Datenschutz & deine Daten](/de/privacy/#usage-statistics).
 :::
 
 ::: details Wie schalte ich Nutzungsstatistiken ab?
-Öffne `phi://settings` und schalte im Abschnitt **Du und Phi** den Schalter **Hilf mit, die Funktionen und die Leistung von Phi zu verbessern** aus. Klicke dann auf die eingeblendete Taste **Neu starten**, damit die Änderung wirksam wird. Mit dem Abschalten wird auch die zufällige Kennung gelöscht, die an deinen früheren Berichten hing; schaltest du später wieder ein, erstellt Phi eine neue.
+Öffne `phi://settings` und schalte im Abschnitt **Du und Phi** den Schalter **Hilf mit, die Funktionen und die Leistung von Phi zu verbessern** aus. Klicke dann auf die eingeblendete Taste **Neu starten**, damit die Änderung wirksam wird. Danach werden keine ausführlichen Nutzungsstatistiken und Absturzberichte mehr gesendet; nur die kleine anonyme Zählung läuft weiter.
 :::
 
 ## Time Machine-Backups
