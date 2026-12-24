@@ -5,3 +5,4 @@ node_modules
 !.env.example
 site/.vitepress/cache
 site/.vitepress/dist
+.wrangler
