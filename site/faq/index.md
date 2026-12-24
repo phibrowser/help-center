@@ -333,7 +333,7 @@ Phi Browser is built around a local-first architecture: what Phi remembers stays
 ::: details What does Phi definitely not collect?
 Phi never collects your memory data, your AI interactions, or your browsing context, and it does not use them for training.
 
-Phi does send a small always-on anonymous count (how many installations set Phi as default, use Spaces, use Profiles, and that a crash happened), and, only if you switch it on, detailed usage statistics and crash reports. See [what Phi does send](/privacy/#what-phi-does-send).
+Phi does send a small always-on anonymous count (how many installations set Phi as default, use Spaces, use Profiles, and that a crash happened), and, while the **Help improve Phi's features and performance** switch is on, detailed usage statistics and crash reports. See [what Phi does send](/privacy/#what-phi-does-send).
 :::
 
 ::: details Are my memories stored locally?
@@ -345,11 +345,11 @@ No. Phi does not use your browsing-derived memory or AI interactions to train mo
 :::
 
 ::: details Does Phi collect usage statistics?
-Yes. Phi sends anonymous usage statistics to Phinomenon only while the **Help improve Phi's features and performance** switch is on, and the switch ships enabled. The statistics are about the browser itself: which features get used and how the app performs. They never include the pages you visit, your Memory, or your AI conversations. Reports carry a random installation identifier that has nothing to do with your Phi account. See [Privacy & Your Data](/privacy/#usage-statistics).
+Yes. While the **Help improve Phi's features and performance** switch is on, Phi sends detailed usage statistics and crash reports to Phinomenon. In most regions the switch is on unless you uncheck it during setup; in Europe it starts off. The statistics are about the browser itself: which features get used and how the app performs. They never include the pages you visit, your Memory, or your AI conversations. While you are signed in, statistics and crash reports carry your account identifier. A small anonymous count continues whether the switch is on or off. See [Privacy & Your Data](/privacy/#usage-statistics).
 :::
 
 ::: details How do I turn usage statistics off?
-Open `phi://settings` and turn off **Help improve Phi's features and performance** in the **You and Phi** section, then click the **Relaunch** button that appears so the change takes effect. Turning the switch off also deletes the random identifier attached to your earlier reports; if you turn it back on later, Phi creates a new one.
+Open `phi://settings` and turn off **Help improve Phi's features and performance** in the **You and Phi** section, then click the **Relaunch** button that appears so the change takes effect. Detailed usage statistics and crash reports then stop, and only the small anonymous count continues.
 :::
 
 ## Time Machine Backups

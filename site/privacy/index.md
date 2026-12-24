@@ -1,5 +1,5 @@
 ---
-description: "Learn where Phi Browser stores your data, what it does not collect, how Memory and cloud AI processing work, what anonymous usage statistics include, and how to control or delete AI data."
+description: "Learn where Phi Browser stores your data, what it does not collect, how Memory and cloud AI processing work, what usage statistics include, and how to control or delete AI data."
 ---
 
 # Privacy & Your Data
@@ -27,10 +27,10 @@ A nuance worth knowing: large language models from providers such as Anthropic, 
 Local-first does not mean silent, and you should read this here rather than discover it in a network log.
 
 - **A small anonymous count, always on.** Phi counts how many installations set it as the default browser, use Spaces, use Profiles, and that a crash happened. Counts only, with nothing attached that points back to you.
-- **Detailed statistics and crash reports, only if you switch them on.** The setting is **Help improve Phi's features and performance** in Settings. Turn it on and Phi sends detailed usage statistics and crash reports, carrying your account identifier. Turn it off and neither is sent; only the anonymous counts above continue.
+- **Detailed statistics and crash reports, while the switch is on.** The setting is **Help improve Phi's features and performance** in Settings. While it is on, Phi sends detailed usage statistics and crash reports, and they carry your account identifier while you are signed in. Turn it off and neither is sent; only the anonymous counts above continue.
 - **Your synced data, only if you set up Sync.** Spaces, bookmarks, pinned tabs, URL Rules, supported settings, and each Profile's browsing history are uploaded to our sync service so your other Macs can fetch them. They are encrypted on your Mac first, with keys only your Macs hold, so the service stores copies it cannot read. If you choose **Use your account's data** while setting up a Mac, Phi deletes that Mac's own Phi data first and replaces it with your account's. See [Sync](/sync/).
 
-Crash reports go to Sentry and are kept for 90 days. A crash report can include a memory snapshot of the process that failed, which may incidentally contain fragments of page content or text you had typed. That is one of the reasons the switch is off until you turn it on.
+Crash reports go to Sentry and are kept for 90 days. A crash report can include a memory snapshot of the process that failed, which may incidentally contain fragments of page content or text you had typed. If you would rather not send that, turn the switch off.
 
 There is no setting that turns off the anonymous baseline. If you want a browser that sends nothing at all, build the open-source client from source.
 
@@ -40,11 +40,11 @@ You can also narrow what leaves your Mac at all. With [Private AI](/private-ai/)
 
 ## Usage statistics
 
-Phi does have one telemetry switch: **Help improve Phi's features and performance**. It is off until you turn it on, and while it is on, Phi sends detailed usage statistics and crash reports to Phinomenon. The small anonymous counts described above continue either way.
+Phi does have one telemetry switch: **Help improve Phi's features and performance**. When you set up Phi, its checkbox is already checked in most regions. It starts unchecked if your region is in Europe, or if Phi cannot tell your region. While the switch is on, Phi sends detailed usage statistics and crash reports to Phinomenon. The small anonymous counts described above continue either way.
 
 The statistics are about the browser itself: which features get used and how the app performs. They never include the pages you visit, their content, your Memory, or your AI conversations.
 
-The anonymous counts carry no identifier at all. A crash report is different: while you are signed in it carries your account identifier, so a crash can be tied back to your account. Turning the switch off stops both the detailed statistics and the crash reports; only the anonymous counts continue.
+The anonymous counts carry no identifier at all. Detailed statistics and crash reports are different: while you are signed in they carry your account identifier, so they can be tied back to your account. Turning the switch off stops both; only the anonymous counts continue.
 
 To change the setting, open `phi://settings` and look in the **You and Phi** section, just below your account row. When you flip the switch, a **Relaunch** button appears next to it, and the new choice takes effect once Phi relaunches.
 
