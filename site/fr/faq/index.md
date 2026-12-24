@@ -333,7 +333,7 @@ Phi Browser repose sur une architecture qui privilégie le local : ce que Phi r
 ::: details Que Phi ne collecte-t-il jamais ?
 Phi ne collecte jamais vos données de mémoire, vos interactions avec l'IA ni votre contexte de navigation, et il ne les utilise pas pour l'entraînement.
 
-Phi envoie bien un petit comptage anonyme toujours actif (combien d'installations définissent Phi par défaut, utilisent les Espaces, utilisent les Profils, et le fait qu'un plantage s'est produit), et, seulement si vous l'activez, des statistiques d'utilisation détaillées et des rapports de plantage. Consultez [ce que Phi envoie](/fr/privacy/#what-phi-does-send).
+Phi envoie bien un petit comptage anonyme toujours actif (combien d'installations définissent Phi par défaut, utilisent les Espaces, utilisent les Profils, et le fait qu'un plantage s'est produit), et, tant que l'interrupteur **Contribuer à améliorer les fonctionnalités et les performances de Phi** est activé, des statistiques d'utilisation détaillées et des rapports de plantage. Consultez [ce que Phi envoie](/fr/privacy/#what-phi-does-send).
 :::
 
 ::: details Mes souvenirs sont-ils stockés localement ?
@@ -345,11 +345,11 @@ Non. Phi n'utilise ni la mémoire issue de votre navigation ni vos interactions 
 :::
 
 ::: details Phi collecte-t-il des statistiques d'utilisation ?
-Oui. Phi n'envoie des statistiques d'utilisation anonymes à Phinomenon que lorsque l'interrupteur **Contribuer à améliorer les fonctionnalités et performances de Phi** est activé, et cet interrupteur est activé par défaut. Ces statistiques portent sur le navigateur lui-même : quelles fonctions sont utilisées et comment l'application se comporte. Elles n'incluent jamais les pages que vous visitez, votre Mémoire ni vos conversations d'IA. Les rapports portent un identifiant d'installation aléatoire sans aucun lien avec votre compte Phi. Consultez [Confidentialité et vos données](/fr/privacy/#usage-statistics).
+Oui. Tant que l'interrupteur **Contribuer à améliorer les fonctionnalités et les performances de Phi** est activé, Phi envoie des statistiques d'utilisation détaillées et des rapports de plantage à Phinomenon. Dans la plupart des régions, il est activé sauf si vous décochez la case lors de la configuration ; en Europe, il est désactivé au départ. Ces statistiques portent sur le navigateur lui-même : quelles fonctions sont utilisées et comment l'application se comporte. Elles n'incluent jamais les pages que vous visitez, votre Mémoire ni vos conversations d'IA. Lorsque vous êtes connecté, les statistiques et les rapports de plantage portent votre identifiant de compte. Un petit comptage anonyme continue, que l'interrupteur soit activé ou non. Consultez [Confidentialité et vos données](/fr/privacy/#usage-statistics).
 :::
 
 ::: details Comment désactiver les statistiques d'utilisation ?
-Ouvrez `phi://settings` et désactivez **Contribuer à améliorer les fonctionnalités et performances de Phi** dans la section **Phi et vous**, puis cliquez sur le bouton **Relancer** qui apparaît pour appliquer le changement. Désactiver l'interrupteur supprime aussi l'identifiant aléatoire associé à vos rapports précédents ; si vous le réactivez plus tard, Phi en crée un nouveau.
+Ouvrez `phi://settings` et désactivez **Contribuer à améliorer les fonctionnalités et les performances de Phi** dans la section **Phi et vous**, puis cliquez sur le bouton **Relancer** qui apparaît pour appliquer le changement. Les statistiques d'utilisation détaillées et les rapports de plantage cessent alors d'être envoyés ; seul le petit comptage anonyme continue.
 :::
 
 ## Sauvegardes Time Machine

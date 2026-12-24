@@ -333,7 +333,7 @@ Phi Browser is gebouwd rond een local-first-architectuur: wat Phi onthoudt, blij
 ::: details Wat verzamelt Phi in elk geval niet?
 Phi verzamelt nooit je geheugengegevens, je AI-interacties of je browsecontext, en gebruikt ze niet voor training.
 
-Phi verstuurt wel een kleine, altijd actieve anonieme telling (hoeveel installaties Phi als standaard instellen, Spaces gebruiken, Profielen gebruiken, en dat er een crash is geweest), en, alleen als jij het aanzet, gedetailleerde gebruiksstatistieken en crashrapporten. Zie [wat Phi wel verstuurt](/nl/privacy/#what-phi-does-send).
+Phi verstuurt wel een kleine, altijd actieve anonieme telling (hoeveel installaties Phi als standaard instellen, Spaces gebruiken, Profielen gebruiken, en dat er een crash is geweest), en, zolang de schakelaar **Help de functies en prestaties van Phi te verbeteren** aanstaat, gedetailleerde gebruiksstatistieken en crashrapporten. Zie [wat Phi wel verstuurt](/nl/privacy/#what-phi-does-send).
 :::
 
 ::: details Worden mijn herinneringen lokaal opgeslagen?
@@ -345,11 +345,11 @@ Nee. Phi gebruikt je uit browsen afgeleide geheugen en AI-interacties niet om mo
 :::
 
 ::: details Verzamelt Phi gebruiksstatistieken?
-Ja. Phi verstuurt anonieme gebruiksstatistieken naar Phinomenon, maar alleen zolang de schakelaar **Help de functies en prestaties van Phi te verbeteren** aanstaat, en die schakelaar staat bij levering aan. De statistieken gaan over de browser zelf: welke functies worden gebruikt en hoe de app presteert. Ze bevatten nooit de pagina's die je bezoekt, je Geheugen of je AI-gesprekken. Rapporten dragen een willekeurige installatie-identifier die niets met je Phi-account te maken heeft. Zie [Privacy en je gegevens](/nl/privacy/#usage-statistics).
+Ja. Zolang de schakelaar **Help de functies en prestaties van Phi te verbeteren** aanstaat, verstuurt Phi gedetailleerde gebruiksstatistieken en crashrapporten naar Phinomenon. In de meeste regio's staat hij aan, tenzij je het vinkje bij het instellen weghaalt; in Europa staat hij eerst uit. De statistieken gaan over de browser zelf: welke functies worden gebruikt en hoe de app presteert. Ze bevatten nooit de pagina's die je bezoekt, je Geheugen of je AI-gesprekken. Zolang je bent ingelogd, dragen statistieken en crashrapporten je account-ID. Een kleine anonieme telling gaat door, of de schakelaar nu aan- of uitstaat. Zie [Privacy en je gegevens](/nl/privacy/#usage-statistics).
 :::
 
 ::: details Hoe zet ik gebruiksstatistieken uit?
-Open `phi://settings` en zet **Help de functies en prestaties van Phi te verbeteren** uit in het gedeelte **Jij en Phi**. Klik daarna op de knop **Opnieuw starten** die verschijnt, zodat de wijziging ingaat. De schakelaar uitzetten verwijdert ook de willekeurige identifier die aan je eerdere rapporten hing; zet je hem later weer aan, dan maakt Phi een nieuwe aan.
+Open `phi://settings` en zet **Help de functies en prestaties van Phi te verbeteren** uit in het gedeelte **Jij en Phi**. Klik daarna op de knop **Opnieuw starten** die verschijnt, zodat de wijziging ingaat. Daarna worden er geen gedetailleerde gebruiksstatistieken en crashrapporten meer verstuurd; alleen de kleine anonieme telling gaat door.
 :::
 
 ## Time Machine-back-ups

@@ -333,7 +333,7 @@ Phi Browser está construido sobre una arquitectura que prioriza lo local: lo qu
 ::: details ¿Qué es lo que Phi seguro que no recopila?
 Phi nunca recopila tus datos de memoria, tus interacciones de IA ni tu contexto de navegación, y no los usa para entrenamiento.
 
-Phi sí envía un pequeño recuento anónimo siempre activo (cuántas instalaciones establecen Phi como navegador predeterminado, usan Espacios, usan Perfiles y que se produjo un fallo) y, solo si tú lo activas, estadísticas de uso detalladas e informes de fallos. Consulta [qué envía Phi](/es/privacy/#what-phi-does-send).
+Phi sí envía un pequeño recuento anónimo siempre activo (cuántas instalaciones establecen Phi como navegador predeterminado, usan Espacios, usan Perfiles y que se produjo un fallo) y, mientras el interruptor **Ayudar a mejorar las funciones y el rendimiento de Phi** está activado, estadísticas de uso detalladas e informes de fallos. Consulta [qué envía Phi](/es/privacy/#what-phi-does-send).
 :::
 
 ::: details ¿Se guardan mis recuerdos localmente?
@@ -345,11 +345,11 @@ No. Phi no usa la memoria derivada de tu navegación ni tus interacciones de IA 
 :::
 
 ::: details ¿Recopila Phi estadísticas de uso?
-Sí. Phi envía estadísticas de uso anónimas a Phinomenon solo mientras el interruptor **Ayudar a mejorar las funciones y el rendimiento de Phi** está activado, y ese interruptor viene activado de serie. Las estadísticas hablan del propio navegador: qué funciones se usan y cómo rinde la aplicación. Nunca incluyen las páginas que visitas, tu Memoria ni tus conversaciones de IA. Los informes llevan un identificador de instalación aleatorio que no tiene ninguna relación con tu cuenta de Phi. Consulta [Privacidad y tus datos](/es/privacy/#usage-statistics).
+Sí. Mientras el interruptor **Ayudar a mejorar las funciones y el rendimiento de Phi** está activado, Phi envía estadísticas de uso detalladas e informes de fallos a Phinomenon. En la mayoría de las regiones está activado salvo que desmarques la casilla durante la configuración; en Europa empieza desactivado. Las estadísticas hablan del propio navegador: qué funciones se usan y cómo rinde la aplicación. Nunca incluyen las páginas que visitas, tu Memoria ni tus conversaciones de IA. Mientras tienes la sesión iniciada, las estadísticas y los informes de fallos llevan tu identificador de cuenta. Un pequeño recuento anónimo continúa tanto si el interruptor está activado como si no. Consulta [Privacidad y tus datos](/es/privacy/#usage-statistics).
 :::
 
 ::: details ¿Cómo desactivo las estadísticas de uso?
-Abre `phi://settings` y desactiva **Ayudar a mejorar las funciones y el rendimiento de Phi** en la sección **Tú y Phi**; luego haz clic en el botón **Reiniciar** que aparece para que el cambio surta efecto. Desactivar el interruptor también elimina el identificador aleatorio asociado a tus informes anteriores; si lo vuelves a activar más adelante, Phi crea uno nuevo.
+Abre `phi://settings` y desactiva **Ayudar a mejorar las funciones y el rendimiento de Phi** en la sección **Tú y Phi**; luego haz clic en el botón **Reiniciar** que aparece para que el cambio surta efecto. A partir de ahí dejan de enviarse las estadísticas de uso detalladas y los informes de fallos; solo continúa el pequeño recuento anónimo.
 :::
 
 ## Copias de seguridad de Time Machine

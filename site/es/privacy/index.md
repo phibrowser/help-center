@@ -1,5 +1,5 @@
 ---
-description: "Descubre dónde guarda Phi Browser tus datos, qué no recopila, cómo funcionan la Memoria y el procesamiento de IA en la nube, qué incluyen las estadísticas de uso anónimas y cómo controlar o eliminar los datos de IA."
+description: "Descubre dónde guarda Phi Browser tus datos, qué no recopila, cómo funcionan la Memoria y el procesamiento de IA en la nube, qué incluyen las estadísticas de uso y cómo controlar o eliminar los datos de IA."
 ---
 
 # Privacidad y tus datos
@@ -27,10 +27,10 @@ Un matiz que conviene conocer: para procesar tareas pueden usarse grandes modelo
 Prioridad local no significa silencio, y es mejor que leas esto aquí a que lo descubras en un registro de red.
 
 - **Un pequeño recuento anónimo, siempre activo.** Phi cuenta cuántas instalaciones lo establecen como navegador predeterminado, usan Espacios, usan Perfiles, y que ocurrió un fallo. Solo recuentos, sin nada adjunto que apunte de vuelta a ti.
-- **Estadísticas detalladas e informes de fallos, solo si los activas.** El ajuste es **Ayudar a mejorar las funciones y el rendimiento de Phi**, en la Configuración. Actívalo y Phi envía estadísticas de uso detalladas e informes de fallos, que llevan tu identificador de cuenta. Desactívalo y no se envía ninguno de los dos; solo continúan los recuentos anónimos de arriba.
+- **Estadísticas detalladas e informes de fallos, mientras el interruptor esté activado.** El ajuste es **Ayudar a mejorar las funciones y el rendimiento de Phi**, en la Configuración. Mientras está activado, Phi envía estadísticas de uso detalladas e informes de fallos, que llevan tu identificador de cuenta si has iniciado sesión. Desactívalo y no se envía ninguno de los dos; solo continúan los recuentos anónimos de arriba.
 - **Tus datos sincronizados, solo si configuras la sincronización.** Los Espacios, los marcadores, las pestañas fijadas, las Reglas de URL, los ajustes compatibles y el historial de navegación de cada Perfil se suben a nuestro servicio de sincronización para que tus otros Mac puedan obtenerlos. Primero se cifran en tu Mac, con claves que solo tienen tus Mac, así que el servicio almacena copias que no puede leer. Si eliges **Usar los datos de tu cuenta** al configurar un Mac, Phi elimina primero los datos de Phi propios de ese Mac y los reemplaza por los de tu cuenta. Consulta [Sincronización](/es/sync/).
 
-Los informes de fallos van a Sentry y se conservan durante 90 días. Un informe de fallo puede incluir una instantánea de la memoria del proceso que falló, que puede contener de forma incidental fragmentos del contenido de una página o de texto que habías escrito. Esa es una de las razones por las que el interruptor está desactivado hasta que tú lo actives.
+Los informes de fallos van a Sentry y se conservan durante 90 días. Un informe de fallo puede incluir una instantánea de la memoria del proceso que falló, que puede contener de forma incidental fragmentos del contenido de una página o de texto que habías escrito. Si prefieres no enviar esa información, desactiva el interruptor.
 
 No hay ningún ajuste que desactive el recuento anónimo de base. Si quieres un navegador que no envíe absolutamente nada, compila el cliente de código abierto desde el código fuente.
 
@@ -40,11 +40,11 @@ También puedes reducir aún más lo que sale de tu Mac. Con la [IA privada](/es
 
 ## Estadísticas de uso {#usage-statistics}
 
-Phi tiene un interruptor de telemetría: **Ayudar a mejorar las funciones y el rendimiento de Phi**. Está activado de forma predeterminada y, mientras lo esté, Phi envía estadísticas de uso anónimas a Phinomenon.
+Phi tiene un interruptor de telemetría: **Ayudar a mejorar las funciones y el rendimiento de Phi**. En la mayoría de las regiones, la casilla correspondiente ya aparece marcada al configurar Phi. Aparece sin marcar si tu región está en Europa o si Phi no puede determinar tu región. Mientras el interruptor está activado, Phi envía estadísticas de uso detalladas e informes de fallos a Phinomenon. Los pequeños recuentos anónimos descritos arriba continúan en cualquier caso.
 
 Las estadísticas tratan sobre el propio navegador: qué funciones se usan y cómo rinde la app. Nunca incluyen las páginas que visitas, su contenido, tu Memoria ni tus conversaciones de IA.
 
-Cada informe lleva un identificador aleatorio creado para tu instalación. No tiene nada que ver con tu cuenta de Phi, y pertenece al navegador en su conjunto, no a ningún Espacio ni Perfil. Desactivar el interruptor elimina el identificador; volver a activarlo más tarde crea uno nuevo, de modo que tus informes antiguos y los nuevos no pueden vincularse.
+Los recuentos anónimos no llevan ningún identificador. Las estadísticas detalladas y los informes de fallos son distintos: mientras tienes la sesión iniciada llevan tu identificador de cuenta, así que se pueden vincular a tu cuenta. Al desactivar el interruptor se detienen ambos; solo continúan los recuentos anónimos.
 
 Para cambiar el ajuste, abre `phi://settings` y busca en la sección **Tú y Phi**, justo debajo de la fila de tu cuenta. Al cambiar el interruptor aparece a su lado un botón **Reiniciar**, y la nueva elección surte efecto cuando Phi se reinicia.
 
